@@ -1,5 +1,59 @@
 [
  {
+  "path": "reports/jeff_navarroo/2026-12-01-2329-own-jeff.md",
+  "title": "Own account review",
+  "accounts": [
+   "jeff_navarroo"
+  ],
+  "brand": "jeff",
+  "focus": "own",
+  "scope": "single",
+  "created": "2026-12-01T23:29:45Z",
+  "requestedBy": "scheduled digest"
+ },
+ {
+  "path": "reports/quintanilla_iness/2026-12-01-2328-own-ines.md",
+  "title": "Own account review",
+  "accounts": [
+   "quintanilla_iness"
+  ],
+  "brand": "ines",
+  "focus": "own",
+  "scope": "single",
+  "created": "2026-12-01T23:28:43Z",
+  "requestedBy": "scheduled digest"
+ },
+ {
+  "path": "reports/all-pablo/2026-12-01-2327-full-pablo.md",
+  "title": "Full analysis - all Pablo's competitors",
+  "accounts": [
+   "esmipsicologa",
+   "psico.maxi",
+   "enric_corbera"
+  ],
+  "brand": "pablo",
+  "focus": "full",
+  "scope": "all",
+  "created": "2026-12-01T23:27:09Z",
+  "requestedBy": "scheduled digest"
+ },
+ {
+  "path": "reports/all-jeff/2026-12-01-2324-full-jeff.md",
+  "title": "Full analysis - all Jeff's competitors",
+  "accounts": [
+   "heyismail.co",
+   "joshuatlindsey",
+   "dr.dan.phd",
+   "stephanspeaks",
+   "narcabusecoach"
+  ],
+  "brand": "jeff",
+  "focus": "full",
+  "scope": "all",
+  "created": "2026-12-01T23:24:03Z",
+  "requestedBy": "scheduled digest"
+ },
+ {
   "path": "reports/narcabusecoach/2026-11-20-2136-hooks-jeff.md",
   "title": "Hooks & outliers",
   "accounts": [

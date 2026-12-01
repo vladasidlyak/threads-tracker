@@ -411,5 +411,208 @@
     "what": "[economy] You are a social media strategist analyzing competitors on Threads.  B"
    }
   ]
+ },
+ "2026-12": {
+  "total": 1.7278,
+  "items": [
+   {
+    "t": "2026-12-01T23:06:01Z",
+    "kind": "apify",
+    "usd": 0.008,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"esmipsicologa\"], \"includeViewCoun"
+   },
+   {
+    "t": "2026-12-01T23:06:17Z",
+    "kind": "apify",
+    "usd": 0.0016,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"esmipsicologa\"], \"includeViewCoun"
+   },
+   {
+    "t": "2026-12-01T23:06:33Z",
+    "kind": "apify",
+    "usd": 0.0144,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"psico.maxi\"], \"includeViewCounts\""
+   },
+   {
+    "t": "2026-12-01T23:06:35Z",
+    "kind": "apify",
+    "usd": 0.0,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"psico.maxi\"], \"includeViewCounts\""
+   },
+   {
+    "t": "2026-12-01T23:07:10Z",
+    "kind": "apify",
+    "usd": 0.0976,
+    "what": "deepmine/threads-scraper {\"postUrls\": [\"https://www.threads.com/@psico.maxi/post"
+   },
+   {
+    "t": "2026-12-01T23:07:42Z",
+    "kind": "apify",
+    "usd": 0.0256,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"enric_corbera\"], \"includeViewCoun"
+   },
+   {
+    "t": "2026-12-01T23:07:59Z",
+    "kind": "apify",
+    "usd": 0.0,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"enric_corbera\"], \"includeViewCoun"
+   },
+   {
+    "t": "2026-12-01T23:08:01Z",
+    "kind": "apify",
+    "usd": 0.0,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"ju_zeppa\"], \"includeViewCounts\": "
+   },
+   {
+    "t": "2026-12-01T23:08:03Z",
+    "kind": "apify",
+    "usd": 0.0,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"ju_zeppa\"], \"includeViewCounts\": "
+   },
+   {
+    "t": "2026-12-01T23:08:49Z",
+    "kind": "apify",
+    "usd": 0.0016,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"psicologiaconb\"], \"includeViewCou"
+   },
+   {
+    "t": "2026-12-01T23:08:54Z",
+    "kind": "apify",
+    "usd": 0.0,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"psicologiaconb\"], \"includeViewCou"
+   },
+   {
+    "t": "2026-12-01T23:09:09Z",
+    "kind": "apify",
+    "usd": 0.024,
+    "what": "deepmine/threads-scraper {\"postUrls\": [\"https://www.threads.com/@psicologiaconb/"
+   },
+   {
+    "t": "2026-12-01T23:10:04Z",
+    "kind": "apify",
+    "usd": 0.0832,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"dr.rodrigoarteaga\"], \"includeView"
+   },
+   {
+    "t": "2026-12-01T23:10:12Z",
+    "kind": "apify",
+    "usd": 0.0,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"dr.rodrigoarteaga\"], \"includeView"
+   },
+   {
+    "t": "2026-12-01T23:10:55Z",
+    "kind": "apify",
+    "usd": 0.0176,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"heyismail.co\"], \"includeViewCount"
+   },
+   {
+    "t": "2026-12-01T23:11:19Z",
+    "kind": "apify",
+    "usd": 0.0016,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"heyismail.co\"], \"includeViewCount"
+   },
+   {
+    "t": "2026-12-01T23:11:52Z",
+    "kind": "apify",
+    "usd": 0.0832,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"joshuatlindsey\"], \"includeViewCou"
+   },
+   {
+    "t": "2026-12-01T23:14:59Z",
+    "kind": "apify",
+    "usd": 0.0064,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"joshuatlindsey\"], \"includeViewCou"
+   },
+   {
+    "t": "2026-12-01T23:15:22Z",
+    "kind": "apify",
+    "usd": 0.0208,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"dr.dan.phd\"], \"includeViewCounts\""
+   },
+   {
+    "t": "2026-12-01T23:15:33Z",
+    "kind": "apify",
+    "usd": 0.0,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"dr.dan.phd\"], \"includeViewCounts\""
+   },
+   {
+    "t": "2026-12-01T23:15:34Z",
+    "kind": "apify",
+    "usd": 0.0,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"quintanilla_iness\"], \"includeView"
+   },
+   {
+    "t": "2026-12-01T23:15:36Z",
+    "kind": "apify",
+    "usd": 0.0,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"quintanilla_iness\"], \"includeView"
+   },
+   {
+    "t": "2026-12-01T23:16:01Z",
+    "kind": "apify",
+    "usd": 0.0832,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"jeff_navarroo\"], \"includeViewCoun"
+   },
+   {
+    "t": "2026-12-01T23:16:20Z",
+    "kind": "apify",
+    "usd": 0.0064,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"jeff_navarroo\"], \"includeViewCoun"
+   },
+   {
+    "t": "2026-12-01T23:16:35Z",
+    "kind": "apify",
+    "usd": 0.0112,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"stephanspeaks\"], \"includeViewCoun"
+   },
+   {
+    "t": "2026-12-01T23:16:48Z",
+    "kind": "apify",
+    "usd": 0.0,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"stephanspeaks\"], \"includeViewCoun"
+   },
+   {
+    "t": "2026-12-01T23:17:46Z",
+    "kind": "apify",
+    "usd": 0.0832,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"narcabusecoach\"], \"includeViewCou"
+   },
+   {
+    "t": "2026-12-01T23:17:57Z",
+    "kind": "apify",
+    "usd": 0.0,
+    "what": "deepmine/threads-posts-scraper {\"usernames\": [\"narcabusecoach\"], \"includeViewCou"
+   },
+   {
+    "t": "2026-12-01T23:21:04Z",
+    "kind": "claude",
+    "usd": 0.3059,
+    "what": "empty answer"
+   },
+   {
+    "t": "2026-12-01T23:24:03Z",
+    "kind": "claude",
+    "usd": 0.2778,
+    "what": "[standard] You are a social media strategist analyzing competitors on Threads.  "
+   },
+   {
+    "t": "2026-12-01T23:27:09Z",
+    "kind": "claude",
+    "usd": 0.3108,
+    "what": "[standard] You are a social media strategist analyzing competitors on Threads.  "
+   },
+   {
+    "t": "2026-12-01T23:28:43Z",
+    "kind": "claude",
+    "usd": 0.1632,
+    "what": "[standard] You are a social media strategist analyzing competitors on Threads.  "
+   },
+   {
+    "t": "2026-12-01T23:29:45Z",
+    "kind": "claude",
+    "usd": 0.1005,
+    "what": "[standard] You are a social media strategist analyzing competitors on Threads.  "
+   }
+  ]
  }
 }

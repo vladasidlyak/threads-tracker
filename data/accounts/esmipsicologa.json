@@ -4,8 +4,8 @@
   "fullName": "Elizabeth Clapés",
   "bio": "🎓 Directora y docente de Máster\n🌀 ORIGEN. Máster de especialización en trauma \n📖 Autora de 5 libros\n📍 Citas online en Esmipsicologa.com",
   "url": "https://www.threads.com/@esmipsicologa",
-  "followers": 225299,
-  "lastFetched": "2026-11-20T13:11:13Z"
+  "followers": 225339,
+  "lastFetched": "2026-12-01T23:06:17Z"
  },
  "followersHistory": [
   {
@@ -15,6 +15,10 @@
   {
    "d": "2026-11-20",
    "followers": 225299
+  },
+  {
+   "d": "2026-12-01",
+   "followers": 225339
   }
  ],
  "posts": {
@@ -3103,17 +3107,17 @@
    "type": "reply",
    "text": "❤️",
    "date": "2026-11-19T19:55:31Z",
-   "likes": 2,
-   "replies": 0,
+   "likes": 3,
+   "replies": 1,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "views": 171,
+   "views": 348,
    "url": "https://www.threads.com/@esmipsicologa/post/Df74We9DE5U",
    "media": "text",
    "parentText": "Me encantan los libros de @esmipsicologa 💛✨ se los super recomiendo.",
    "parentAuthor": "anallely_gf",
-   "followers": 225299,
+   "followers": 225339,
    "topicTag": "",
    "hashtags": [],
    "history": [
@@ -3124,6 +3128,14 @@
      "reposts": 0,
      "quotes": 0,
      "views": 171
+    },
+    {
+     "d": "2026-12-01",
+     "likes": 3,
+     "replies": 1,
+     "reposts": 0,
+     "quotes": 0,
+     "views": 348
     }
    ],
    "mech": "Reply",
@@ -3160,6 +3172,138 @@
     }
    ],
    "mech": "Reply",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4038984649816200663": {
+   "id": "4038984649816200663",
+   "account": "esmipsicologa",
+   "type": "post",
+   "text": "¿No os parece inverosímil y gravísimo que, cuando varias mujeres nos sentamos en una mesa, baste con que una hable de una situación de violencia de género para que todas tengamos alguna experiencia macabra que contar?",
+   "date": "2026-11-26T14:48:32Z",
+   "likes": 430,
+   "replies": 7,
+   "reposts": 35,
+   "quotes": 0,
+   "shares": 2,
+   "views": 7893,
+   "url": "https://www.threads.com/@esmipsicologa/post/DgNWyO5jNXX",
+   "media": "text",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 225339,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2026-12-01",
+     "likes": 430,
+     "replies": 7,
+     "reposts": 35,
+     "quotes": 0,
+     "views": 7893
+    }
+   ],
+   "mech": "Question to audience",
+   "cta": "Question / comments",
+   "stage": "Warm-up"
+  },
+  "4037038634443781909": {
+   "id": "4037038634443781909",
+   "account": "esmipsicologa",
+   "type": "post",
+   "text": "Muchas cadenas de trauma que pasan de generación en generación se rompen gracias a que, de repente, una hija se niega a seguir fingiendo que la dinámica familiar es normal.",
+   "date": "2026-11-23T22:22:09Z",
+   "likes": 629,
+   "replies": 2,
+   "reposts": 88,
+   "quotes": 2,
+   "shares": 15,
+   "views": 17210,
+   "url": "https://www.threads.com/@esmipsicologa/post/DgGcT-2jLcV",
+   "media": "text",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 225339,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2026-12-01",
+     "likes": 629,
+     "replies": 2,
+     "reposts": 88,
+     "quotes": 2,
+     "views": 17210
+    }
+   ],
+   "mech": "Statement",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4034879452923858242": {
+   "id": "4034879452923858242",
+   "account": "esmipsicologa",
+   "type": "post",
+   "text": "No hay amor que convierta a un monstruo en un príncipe azul.",
+   "date": "2026-11-20T22:52:14Z",
+   "likes": 334,
+   "replies": 9,
+   "reposts": 33,
+   "quotes": 5,
+   "shares": 3,
+   "views": 12055,
+   "url": "https://www.threads.com/@esmipsicologa/post/Df-xXwXDI1C",
+   "media": "text",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 225339,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2026-12-01",
+     "likes": 334,
+     "replies": 9,
+     "reposts": 33,
+     "quotes": 5,
+     "views": 12055
+    }
+   ],
+   "mech": "One-liner",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4034878923661430837": {
+   "id": "4034878923661430837",
+   "account": "esmipsicologa",
+   "type": "post",
+   "text": "«Hacer que alguien se sienta querido es mucho más importante que decirle constantemente que lo quieres».",
+   "date": "2026-11-20T22:51:11Z",
+   "likes": 507,
+   "replies": 2,
+   "reposts": 81,
+   "quotes": 9,
+   "shares": 6,
+   "views": 11065,
+   "url": "https://www.threads.com/@esmipsicologa/post/Df-xQDcjNA1",
+   "media": "text",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 225339,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2026-12-01",
+     "likes": 507,
+     "replies": 2,
+     "reposts": 81,
+     "quotes": 9,
+     "views": 11065
+    }
+   ],
+   "mech": "Quote",
    "cta": "None",
    "stage": "Reach"
   }
