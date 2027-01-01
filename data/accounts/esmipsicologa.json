@@ -4,8 +4,8 @@
   "fullName": "Elizabeth Clapés",
   "bio": "🎓 Directora y docente de Máster\n🌀 ORIGEN. Máster de especialización en trauma \n📖 Autora de 5 libros\n📍 Citas online en Esmipsicologa.com",
   "url": "https://www.threads.com/@esmipsicologa",
-  "followers": 225339,
-  "lastFetched": "2026-12-01T23:06:17Z"
+  "followers": 224995,
+  "lastFetched": "2027-01-01T13:09:31Z"
  },
  "followersHistory": [
   {
@@ -19,6 +19,10 @@
   {
    "d": "2026-12-01",
    "followers": 225339
+  },
+  {
+   "d": "2027-01-01",
+   "followers": 224995
   }
  ],
  "posts": {
@@ -3304,6 +3308,72 @@
     }
    ],
    "mech": "Quote",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4053615277467516745": {
+   "id": "4053615277467516745",
+   "account": "esmipsicologa",
+   "type": "post",
+   "text": "🥹🩷",
+   "date": "2026-12-16T19:16:59Z",
+   "likes": 4,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "views": 261,
+   "url": "https://www.threads.com/@esmipsicologa/post/DhBVZ4tjD9J",
+   "media": "text",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 224995,
+   "topicTag": "Psicologia",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 4,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "views": 261
+    }
+   ],
+   "mech": "One-liner",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4050892414230758960": {
+   "id": "4050892414230758960",
+   "account": "esmipsicologa",
+   "type": "reply",
+   "text": "",
+   "date": "2026-12-13T01:07:08Z",
+   "likes": 2,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "views": 113,
+   "url": "https://www.threads.com/@esmipsicologa/post/Dg3qTAtjIYw",
+   "media": "gif",
+   "parentText": "Qué bonito cuando encuentras espacios que te hacen pensar, reflexionar y mirar la vida desde otra perspectiva.\n\nHoy he tenido la suerte de asistir a una charla de @esmipsicologa y me llevo muchísimas reflexiones, de esas que se quedan contigo incluso cuando termina la conferencia.\n\nA veces necesitamos parar, escuchar, cuestionarnos algunas cosas y recordar qué es verdaderamente importante en la vida.",
+   "parentAuthor": "nereidasensio",
+   "followers": 225010,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 2,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "views": 113
+    }
+   ],
+   "mech": "Reply",
    "cta": "None",
    "stage": "Reach"
   }

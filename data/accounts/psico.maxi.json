@@ -4,8 +4,8 @@
   "fullName": "Maxi McCoubrey | Psicólogo Clínico",
   "bio": "✍️Divulgación en\nTrauma Complejo & Estrés Postraumático, Abuso Emocional, Narcisismo Patológico\nConsulta online\n24 años de Practica Clínica\nMP52229",
   "url": "https://www.threads.com/@psico.maxi",
-  "followers": 181834,
-  "lastFetched": "2026-12-01T23:06:35Z"
+  "followers": 182498,
+  "lastFetched": "2027-01-01T13:10:12Z"
  },
  "followersHistory": [
   {
@@ -19,6 +19,10 @@
   {
    "d": "2026-12-01",
    "followers": 181834
+  },
+  {
+   "d": "2027-01-01",
+   "followers": 182498
   }
  ],
  "posts": {
@@ -49,8 +53,8 @@
      "views": 23292
     }
    ],
-   "_score": 0.976923076923077,
-   "_er": 0.01615759428929683,
+   "_score": 0.9861538461538462,
+   "_er": 0.016098806562263698,
    "mech": "Story",
    "cta": "None",
    "stage": "Reach"
@@ -92,8 +96,8 @@
      "views": 11255
     }
    ],
-   "_score": 0.9307692307692308,
-   "_er": 0.00479008326275614,
+   "_score": 0.9538461538461538,
+   "_er": 0.0047726550427949896,
    "mech": "Statement",
    "cta": "None",
    "stage": "Reach"
@@ -248,8 +252,8 @@
      "views": 5763
     }
    ],
-   "_score": 0.858974358974359,
-   "_er": 0.001996326319610194,
+   "_score": 0.8846153846153846,
+   "_er": 0.0019890628938399324,
    "mech": "Personal confession",
    "cta": "Question / comments",
    "stage": "Warm-up"
@@ -281,8 +285,8 @@
      "views": 2098
     }
    ],
-   "_score": 0.6384615384615384,
-   "_er": 0.000588448804953969,
+   "_score": 0.6315384615384615,
+   "_er": 0.0005863077951539195,
    "mech": "Story",
    "cta": "None",
    "stage": "Reach"
@@ -314,8 +318,8 @@
      "views": 1023
     }
    ],
-   "_score": 0.3282051282051282,
-   "_er": 0.0002804755986229198,
+   "_score": 0.26461538461538464,
+   "_er": 0.00027945511731635413,
    "mech": "One-liner",
    "cta": "None",
    "stage": "Reach"
@@ -347,8 +351,8 @@
      "views": 610
     }
    ],
-   "_score": 0.24102564102564103,
-   "_er": 0.000269476555539668,
+   "_score": 0.19692307692307692,
+   "_er": 0.0002684960931078697,
    "mech": "One-liner",
    "cta": "None",
    "stage": "Reach"
@@ -380,8 +384,8 @@
      "views": 4031
     }
    ],
-   "_score": 0.7000000000000001,
-   "_er": 0.000863424882035263,
+   "_score": 0.7615384615384615,
+   "_er": 0.0008602834003660314,
    "mech": "One-liner",
    "cta": "None",
    "stage": "Reach"
@@ -413,8 +417,8 @@
      "views": 728
     }
    ],
-   "_score": 0.36410256410256414,
-   "_er": 0.0003134727278726751,
+   "_score": 0.28923076923076924,
+   "_er": 0.0003123321899418076,
    "mech": "One-liner",
    "cta": "None",
    "stage": "Reach"
@@ -446,8 +450,8 @@
      "views": 686
     }
    ],
-   "_score": 0.3307692307692308,
-   "_er": 0.0002969741632477974,
+   "_score": 0.26692307692307693,
+   "_er": 0.00029589365362908085,
    "mech": "One-liner",
    "cta": "None",
    "stage": "Reach"
@@ -479,8 +483,8 @@
      "views": 5600
     }
    ],
-   "_score": 0.7384615384615385,
-   "_er": 0.0009624162697845287,
+   "_score": 0.8,
+   "_er": 0.0009589146182423917,
    "mech": "Statement",
    "cta": "None",
    "stage": "Reach"
@@ -512,8 +516,8 @@
      "views": 951
     }
    ],
-   "_score": 0.3423076923076923,
-   "_er": 0.0002859751201645457,
+   "_score": 0.2707692307692308,
+   "_er": 0.0002849346294205964,
    "mech": "Statement",
    "cta": "None",
    "stage": "Reach"
@@ -545,8 +549,8 @@
      "views": 1609
     }
    ],
-   "_score": 0.4307692307692308,
-   "_er": 0.00032997129249755274,
+   "_score": 0.36923076923076925,
+   "_er": 0.0003287707262545343,
    "mech": "Statement",
    "cta": "None",
    "stage": "Reach"
@@ -578,8 +582,8 @@
      "views": 666
     }
    ],
-   "_score": 0.3871794871794872,
-   "_er": 0.0003354708140391786,
+   "_score": 0.303076923076923,
+   "_er": 0.00033425023835877653,
    "mech": "Question to audience",
    "cta": "Question / comments",
    "stage": "Warm-up"
@@ -611,8 +615,8 @@
      "views": 1485
     }
    ],
-   "_score": 0.6384615384615385,
-   "_er": 0.0007534344512027454,
+   "_score": 0.6723076923076923,
+   "_er": 0.0007506931582811866,
    "mech": "Question to audience",
    "cta": "Question / comments",
    "stage": "Warm-up"
@@ -644,8 +648,8 @@
      "views": 200
     }
    ],
-   "_score": 0.03333333333333333,
-   "_er": 6.0494736957884665e-05,
+   "_score": 0.03230769230769231,
+   "_er": 6.027463314666462e-05,
    "mech": "Statement",
    "cta": "None",
    "stage": "Reach"
@@ -677,8 +681,8 @@
      "views": 303
     }
    ],
-   "_score": 0.0846153846153846,
-   "_er": 7.149378004113642e-05,
+   "_score": 0.06307692307692309,
+   "_er": 7.12336573551491e-05,
    "mech": "One-liner",
    "cta": "None",
    "stage": "Reach"
@@ -710,8 +714,8 @@
      "views": 865
     }
    ],
-   "_score": 0.4653846153846154,
-   "_er": 0.000406964594080315,
+   "_score": 0.37,
+   "_er": 0.00040548389571392566,
    "mech": "Story",
    "cta": "Question / comments",
    "stage": "Warm-up"
@@ -743,8 +747,8 @@
      "views": 416
     }
    ],
-   "_score": 0.11538461538461539,
-   "_er": 9.349186620763993e-05,
+   "_score": 0.08461538461538462,
+   "_er": 9.315170577211805e-05,
    "mech": "Statement",
    "cta": "Question / comments",
    "stage": "Warm-up"
@@ -776,8 +780,8 @@
      "views": 609
     }
    ],
-   "_score": 0.1628205128205128,
-   "_er": 0.00018698373241527987,
+   "_score": 0.12153846153846154,
+   "_er": 0.0001863034115442361,
    "mech": "Statement",
    "cta": "Question / comments",
    "stage": "Warm-up"
@@ -809,8 +813,8 @@
      "views": 1036
     }
    ],
-   "_score": 0.5269230769230769,
-   "_er": 0.0004179636371635668,
+   "_score": 0.43153846153846154,
+   "_er": 0.0004164429199224101,
    "mech": "Question to audience",
    "cta": "Question / comments",
    "stage": "Warm-up"
@@ -842,8 +846,8 @@
      "views": 1966
     }
    ],
-   "_score": 0.7358974358974358,
-   "_er": 0.0010999043083251758,
+   "_score": 0.7923076923076924,
+   "_er": 0.0010959024208484476,
    "mech": "Statement",
    "cta": "None",
    "stage": "Reach"
@@ -875,8 +879,8 @@
      "views": 1090
     }
    ],
-   "_score": 0.558974358974359,
-   "_er": 0.00045096076641332205,
+   "_score": 0.45692307692307693,
+   "_er": 0.00044931999254786356,
    "mech": "Story",
    "cta": "Question / comments",
    "stage": "Warm-up"
@@ -908,8 +912,8 @@
      "views": 821
     }
    ],
-   "_score": 0.11538461538461539,
-   "_er": 6.599425849951054e-05,
+   "_score": 0.09076923076923078,
+   "_er": 6.575414525090686e-05,
    "mech": "Story",
    "cta": "None",
    "stage": "Reach"
@@ -941,8 +945,8 @@
      "views": 924
     }
    ],
-   "_score": 0.29358974358974355,
-   "_er": 0.0002804755986229198,
+   "_score": 0.23307692307692307,
+   "_er": 0.00027945511731635413,
    "mech": "Story",
    "cta": "None",
    "stage": "Reach"
@@ -974,8 +978,8 @@
      "views": 302
     }
    ],
-   "_score": 0.017948717948717947,
-   "_er": 4.949569387463291e-05,
+   "_score": 0.01076923076923077,
+   "_er": 4.9315608938180145e-05,
    "mech": "Story",
    "cta": "None",
    "stage": "Reach"
@@ -1007,8 +1011,8 @@
      "views": 918
     }
    ],
-   "_score": 0.5205128205128204,
-   "_er": 0.0004179636371635668,
+   "_score": 0.4238461538461538,
+   "_er": 0.0004164429199224101,
    "mech": "Question to audience",
    "cta": "Question / comments",
    "stage": "Warm-up"
@@ -1040,8 +1044,8 @@
      "views": 1474
     }
    ],
-   "_score": 0.2641025641025641,
-   "_er": 0.0002309799047482869,
+   "_score": 0.22615384615384615,
+   "_er": 0.000230139508378174,
    "mech": "Story",
    "cta": "None",
    "stage": "Reach"
@@ -1550,8 +1554,8 @@
      "views": 2128
     }
    ],
-   "_score": 0.8,
-   "_er": 0.001633357897862886,
+   "_score": 0.8430769230769231,
+   "_er": 0.0016274150949599447,
    "mech": "Statement",
    "cta": "None",
    "stage": "Reach"
@@ -1585,8 +1589,8 @@
      "views": 934
     }
    ],
-   "_score": 0.46794871794871795,
-   "_er": 0.00040146507253868913,
+   "_score": 0.37153846153846154,
+   "_er": 0.0004000043836096834,
    "mech": "One-liner",
    "cta": "Link in bio / link",
    "stage": "Conversion"
@@ -1620,8 +1624,8 @@
      "views": 4146
     }
    ],
-   "_score": 0.8897435897435897,
-   "_er": 0.0031457263218100024,
+   "_score": 0.9123076923076924,
+   "_er": 0.0031342809236265604,
    "mech": "Story",
    "cta": "None",
    "stage": "Reach"
@@ -1688,8 +1692,8 @@
      "views": 33471
     }
    ],
-   "_score": 0.9615384615384615,
-   "_er": 0.014645225865349715,
+   "_score": 0.9769230769230769,
+   "_er": 0.01459194073359708,
    "mech": "One-liner",
    "cta": "None",
    "stage": "Reach"
@@ -1700,17 +1704,17 @@
    "type": "post",
    "text": "¿Qué conversación te ayudó a mirarte con cariño cuando vos mismo no podías solo ahí? ¿Quien estuvo con vos en ese momento? \n\nSimple y poderoso, un encuentro empático, base de tantas cosas en la historia de la humanidad.\n\nRecreémoslo cada tanto\n\nDale\nVamos a estar bien🍀",
    "date": "2026-12-01T12:47:23Z",
-   "likes": 39,
-   "replies": 4,
+   "likes": 80,
+   "replies": 16,
    "reposts": 5,
-   "quotes": 0,
-   "shares": 4,
-   "views": 641,
+   "quotes": 1,
+   "shares": 5,
+   "views": 1636,
    "url": "https://www.threads.com/@psico.maxi/post/DgaA5VzkX7w",
    "media": "carousel",
    "parentText": "",
    "parentAuthor": "",
-   "followers": 181834,
+   "followers": 182498,
    "topicTag": "",
    "hashtags": [],
    "history": [
@@ -1721,10 +1725,18 @@
      "reposts": 5,
      "quotes": 0,
      "views": 641
+    },
+    {
+     "d": "2027-01-01",
+     "likes": 80,
+     "replies": 16,
+     "reposts": 5,
+     "quotes": 1,
+     "views": 1636
     }
    ],
-   "_score": 0.21794871794871795,
-   "_er": 0.00026397703399804216,
+   "_score": 0.5723076923076923,
+   "_er": 0.0005589102346327083,
    "mech": "Statement",
    "cta": "None",
    "stage": "Reach"
@@ -1735,17 +1747,17 @@
    "type": "post",
    "text": "Ampliando un poco de mi último video (el que está antes que esta publicación)  sobre un meme visto en @porfavorcoherencia  que me hizo pensar mucho. \n\nEl valor de analizar las cuestiones desde diferentes narrativas…. Inclusive desde la genialidad e irreverencia que el humor puede tener como disparador. \n\nDale\nVamos a estar bien🍀",
    "date": "2026-11-30T23:15:31Z",
-   "likes": 28,
-   "replies": 2,
+   "likes": 36,
+   "replies": 3,
    "reposts": 0,
    "quotes": 0,
    "shares": 1,
-   "views": 406,
+   "views": 622,
    "url": "https://www.threads.com/@psico.maxi/post/DgYj-9kkbR7",
    "media": "carousel",
    "parentText": "",
    "parentAuthor": "",
-   "followers": 181834,
+   "followers": 182498,
    "topicTag": "",
    "hashtags": [],
    "history": [
@@ -1756,10 +1768,18 @@
      "reposts": 0,
      "quotes": 0,
      "views": 406
+    },
+    {
+     "d": "2027-01-01",
+     "likes": 36,
+     "replies": 3,
+     "reposts": 0,
+     "quotes": 0,
+     "views": 622
     }
    ],
-   "_score": 0.1346153846153846,
-   "_er": 0.00016498564624877637,
+   "_score": 0.14,
+   "_er": 0.0002137009720654473,
    "mech": "Story",
    "cta": "None",
    "stage": "Reach"
@@ -1793,8 +1813,8 @@
      "views": 2291
     }
    ],
-   "_score": 0.7717948717948718,
-   "_er": 0.0013253846915318368,
+   "_score": 0.8169230769230769,
+   "_er": 0.0013205624171223793,
    "mech": "Statement",
    "cta": "Question / comments",
    "stage": "Warm-up"
@@ -1828,8 +1848,8 @@
      "views": 5786
     }
    ],
-   "_score": 0.8846153846153846,
-   "_er": 0.002320798090566121,
+   "_score": 0.9123076923076924,
+   "_er": 0.0023123541079902244,
    "mech": "Statement",
    "cta": "Question / comments",
    "stage": "Warm-up"
@@ -1863,8 +1883,8 @@
      "views": 1765
     }
    ],
-   "_score": 0.6038461538461538,
-   "_er": 0.0004894574172047032,
+   "_score": 0.5407692307692308,
+   "_er": 0.0004876765772775592,
    "mech": "Story",
    "cta": "None",
    "stage": "Reach"
@@ -1898,8 +1918,8 @@
      "views": 584
     }
    ],
-   "_score": 0.3871794871794872,
-   "_er": 0.0003409703355808045,
+   "_score": 0.30538461538461537,
+   "_er": 0.00033972975046301875,
    "mech": "Statement",
    "cta": "None",
    "stage": "Reach"
@@ -1933,8 +1953,8 @@
      "views": 56644
     }
    ],
-   "_score": 0.8512820512820514,
-   "_er": 0.001484870816238987,
+   "_score": 0.8861538461538461,
+   "_er": 0.0014794682681454044,
    "mech": "Story",
    "cta": "Question / comments",
    "stage": "Warm-up"
@@ -1968,9 +1988,990 @@
      "views": 3515
     }
    ],
-   "_score": 0.7282051282051282,
-   "_er": 0.0009789148344094064,
+   "_score": 0.7907692307692308,
+   "_er": 0.0009753531545551184,
    "mech": "Story",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4064410914962647814": {
+   "id": "4064410914962647814",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "Bibliografía de referencia\n\n• Dokkedahl et al. (2022). Systematic Reviews, 11, 163.\n• Ozer et al. (2003). Psychological Bulletin, 129(1), 52–73.\n• Ressler et al. (2022). Nature Reviews Neurology, 18(5), 273–288.",
+   "date": "2026-12-31T16:45:59Z",
+   "likes": 48,
+   "replies": 0,
+   "reposts": 4,
+   "quotes": 0,
+   "shares": 7,
+   "views": 1013,
+   "url": "https://www.threads.com/@psico.maxi/post/DhnsDFnkasG",
+   "media": "link",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 48,
+     "replies": 0,
+     "reposts": 4,
+     "quotes": 0,
+     "views": 1013
+    }
+   ],
+   "_score": 0.28615384615384615,
+   "_er": 0.0002849346294205964,
+   "mech": "List / signs",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4064274709839257350": {
+   "id": "4064274709839257350",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "Gracias por estar aqui, acompañándonos \nAbrazos de corazón\n\nDale\nVamos a estar bien🍀",
+   "date": "2026-12-31T12:15:24Z",
+   "likes": 92,
+   "replies": 13,
+   "reposts": 2,
+   "quotes": 0,
+   "shares": 23,
+   "views": 969,
+   "url": "https://www.threads.com/@psico.maxi/post/DhnNFCtkp8G",
+   "media": "video",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 92,
+     "replies": 13,
+     "reposts": 2,
+     "quotes": 0,
+     "views": 969
+    }
+   ],
+   "_score": 0.5469230769230768,
+   "_er": 0.0005863077951539195,
+   "mech": "One-liner",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4063657626143122101": {
+   "id": "4063657626143122101",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "Sutil….\n\nAh! Y nunca te olvides que el humor también es salud\n\nDale\nVamos a estar bien🍀",
+   "date": "2026-12-30T15:49:20Z",
+   "likes": 59,
+   "replies": 5,
+   "reposts": 1,
+   "quotes": 0,
+   "shares": 0,
+   "views": 1170,
+   "url": "https://www.threads.com/@psico.maxi/post/DhlAxSvEWK1",
+   "media": "image",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 59,
+     "replies": 5,
+     "reposts": 1,
+     "quotes": 0,
+     "views": 1170
+    }
+   ],
+   "_score": 0.3807692307692308,
+   "_er": 0.0003561682867757455,
+   "mech": "One-liner",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4062934302437999171": {
+   "id": "4062934302437999171",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "¿Conociste esa sensación?\n\nPrimero a salvo\n\nDale! \nVamos a a estar bien🍀",
+   "date": "2026-12-29T15:52:15Z",
+   "likes": 124,
+   "replies": 5,
+   "reposts": 4,
+   "quotes": 0,
+   "shares": 13,
+   "views": 1210,
+   "url": "https://www.threads.com/@psico.maxi/post/DhicTjCkQJD",
+   "media": "video",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 124,
+     "replies": 5,
+     "reposts": 4,
+     "quotes": 0,
+     "views": 1210
+    }
+   ],
+   "_score": 0.6446153846153846,
+   "_er": 0.0007287751098642177,
+   "mech": "Question to audience",
+   "cta": "Question / comments",
+   "stage": "Warm-up"
+  },
+  "4062456882656302151": {
+   "id": "4062456882656302151",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "Dejemos de interpretar el maltrato como un reflejo de quien lo recibe. El otro actúa desde su propia lógica interna, mostrando quién es, no quién sos vos.\n\nEn situaciones de abuso, la responsabilidad no se distribuye al 50 y 50.\n\nPrimero a salvo.\n\nDale, vamos a estar bien🍀",
+   "date": "2026-12-29T00:03:41Z",
+   "likes": 219,
+   "replies": 4,
+   "reposts": 17,
+   "quotes": 2,
+   "shares": 19,
+   "views": 4548,
+   "url": "https://www.threads.com/@psico.maxi/post/DhgvwLOEdRH",
+   "media": "image",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 219,
+     "replies": 4,
+     "reposts": 17,
+     "quotes": 2,
+     "views": 4548
+    }
+   ],
+   "_score": 0.8415384615384616,
+   "_er": 0.0013260419292266217,
+   "mech": "Statement",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4062388729326708910": {
+   "id": "4062388729326708910",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "Un pequeño ensayo de dos minutos sobre la diferencia entre culpa en  #abusoemocional y lógicas sistémicas de responsabilidad circular …¿lo sabías? \n¿Qué piensas?\n\nHagamos esta página entre todos!\n\nDale!\nVamos a estar bien🍀 \n.\n.\n.\n.\n.\n.\n.\n,\n \n#abusoemocionalnarcisista #narcisismo #narcisismopatologico",
+   "date": "2026-12-28T21:48:21Z",
+   "likes": 112,
+   "replies": 4,
+   "reposts": 8,
+   "quotes": 2,
+   "shares": 32,
+   "views": 1697,
+   "url": "https://www.threads.com/@psico.maxi/post/DhggQafEaiu",
+   "media": "video",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [
+    "#abusoemocional",
+    "#abusoemocionalnarcisista",
+    "#narcisismo",
+    "#narcisismopatologico"
+   ],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 112,
+     "replies": 4,
+     "reposts": 8,
+     "quotes": 2,
+     "views": 1697
+    }
+   ],
+   "_score": 0.6507692307692308,
+   "_er": 0.0006904185251345221,
+   "mech": "Story",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4061707001557167010": {
+   "id": "4061707001557167010",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "Renuncia a lo que te deben cuando ya esperaste suficiente y empieza a dártelo vos… procúrate la calma que te debes. Déjate en paz\n\nEsbozos de mis deseos para los últimos días del año…\n\n¿Cómo? Lo iremos viendo… pero posiciónate en esta convicción, hace la diferencia. \n\nDale\nVamos a estar bien🍀",
+   "date": "2026-12-27T23:13:52Z",
+   "likes": 155,
+   "replies": 12,
+   "reposts": 2,
+   "quotes": 0,
+   "shares": 10,
+   "views": 1350,
+   "url": "https://www.threads.com/@psico.maxi/post/DheFP-BiCui",
+   "media": "video",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 155,
+     "replies": 12,
+     "reposts": 2,
+     "quotes": 0,
+     "views": 1350
+    }
+   ],
+   "_score": 0.7123076923076923,
+   "_er": 0.0009260375456169382,
+   "mech": "Statement",
+   "cta": "Question / comments",
+   "stage": "Warm-up"
+  },
+  "4061519124699007046": {
+   "id": "4061519124699007046",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "¿Qué piensas? \n👉Legitimar el enojo frente al maltrato tiene una función restitutiva: nos permite reconocer la injusticia, movilizar recursos y establecer límites.\n\nAprender a mandar al carajo también puede ser un ejercicio de autonomía emocional.\n\nPorque negar el enojo también enajena.\n\nLa calma es una conquista tardía de este tránsito fluctuante.\n\nPrimero a salvo. \n\nDale\nVamos a a estar bien🍀",
+   "date": "2026-12-27T17:00:31Z",
+   "likes": 86,
+   "replies": 1,
+   "reposts": 3,
+   "quotes": 0,
+   "shares": 17,
+   "views": 1603,
+   "url": "https://www.threads.com/@psico.maxi/post/DhdaiAEI8hG",
+   "media": "carousel",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 86,
+     "replies": 1,
+     "reposts": 3,
+     "quotes": 0,
+     "views": 1603
+    }
+   ],
+   "_score": 0.5546153846153846,
+   "_er": 0.0004931560893818015,
+   "mech": "Story",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4059301933646706457": {
+   "id": "4059301933646706457",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "Tantos años fluyendo, soltando y aprendiendo a poner límites, que llega un punto en el que no soportás a nadie. 😂🎄\n\nEs humor. Creo que, con el tiempo, uno se vuelve más selectivo y elige abrirse a quienes le resultan significativos…\n\nAceptación, compromiso con nuestros valores y aprender a dejarnos en paz.\n\nQue celebrar, incluso eligiendo no celebrar, vuelva a tener sentido. Aunque sea con un sanguchito y tu perro debajo de un pino.\n\nEl humor también es salud.\n\nDale, vamos a estar bien🍀",
+   "date": "2026-12-24T15:35:21Z",
+   "likes": 365,
+   "replies": 22,
+   "reposts": 22,
+   "quotes": 2,
+   "shares": 28,
+   "views": 6822,
+   "url": "https://www.threads.com/@psico.maxi/post/DhViZn_EXcZ",
+   "media": "image",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 365,
+     "replies": 22,
+     "reposts": 22,
+     "quotes": 2,
+     "views": 6822
+    }
+   ],
+   "_score": 0.9030769230769231,
+   "_er": 0.00225207947484356,
+   "mech": "Story",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4058842885864371876": {
+   "id": "4058842885864371876",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "¿O no? Ah y nunca te olvides que el humor también es salud…\n\nDale!\nVamos a estar bien🍀",
+   "date": "2026-12-24T00:23:19Z",
+   "likes": 117,
+   "replies": 9,
+   "reposts": 5,
+   "quotes": 0,
+   "shares": 0,
+   "views": 1765,
+   "url": "https://www.threads.com/@psico.maxi/post/DhT6BmbETak",
+   "media": "image",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 117,
+     "replies": 9,
+     "reposts": 5,
+     "quotes": 0,
+     "views": 1765
+    }
+   ],
+   "_score": 0.6707692307692308,
+   "_er": 0.0007178160856557332,
+   "mech": "Question to audience",
+   "cta": "Question / comments",
+   "stage": "Warm-up"
+  },
+  "4058086952536197781": {
+   "id": "4058086952536197781",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "Una conversación que imaginé viendo a tantos influencers autoproclamándose seres de luz, fluyendo, vibrando y cerrando el año a puro éxtasis, entre tules al viento, olas del mar y gaviotas que se pierden en el horizonte.\n\nHay dos cosas que no sabemos: si todo eso será cierto y quién les preguntó. 😂\n\nAh, y nunca te olvides de que el humor también es salud.\n\nDale, vamos a estar bien🍀",
+   "date": "2026-12-22T23:21:24Z",
+   "likes": 77,
+   "replies": 6,
+   "reposts": 3,
+   "quotes": 1,
+   "shares": 1,
+   "views": 1536,
+   "url": "https://www.threads.com/@psico.maxi/post/DhROJUpkUqV",
+   "media": "image",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 77,
+     "replies": 6,
+     "reposts": 3,
+     "quotes": 1,
+     "views": 1536
+    }
+   ],
+   "_score": 0.52,
+   "_er": 0.00047671755306907473,
+   "mech": "Story",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4056533898074624615": {
+   "id": "4056533898074624615",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "¿Cómo arruinarle la noche a un profesional de la salud informado en trauma? \n\nAh! Y nunca te olvides que el humor también es salud \n\nDale\nVamos a estar bien🍀",
+   "date": "2026-12-20T19:55:48Z",
+   "likes": 100,
+   "replies": 12,
+   "reposts": 10,
+   "quotes": 1,
+   "shares": 15,
+   "views": 1844,
+   "url": "https://www.threads.com/@psico.maxi/post/DhLtBZ-EZJn",
+   "media": "video",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 100,
+     "replies": 12,
+     "reposts": 10,
+     "quotes": 1,
+     "views": 1844
+    }
+   ],
+   "_score": 0.6492307692307693,
+   "_er": 0.0006739799888217953,
+   "mech": "Question to audience",
+   "cta": "Question / comments",
+   "stage": "Warm-up"
+  },
+  "4056431842630737726": {
+   "id": "4056431842630737726",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "",
+   "date": "2026-12-20T16:32:59Z",
+   "likes": 46,
+   "replies": 1,
+   "reposts": 1,
+   "quotes": 1,
+   "shares": 2,
+   "views": 1130,
+   "url": "https://www.threads.com/@psico.maxi/post/DhLV0Tblp8-",
+   "media": "image",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 46,
+     "replies": 1,
+     "reposts": 1,
+     "quotes": 1,
+     "views": 1130
+    }
+   ],
+   "_score": 0.2553846153846154,
+   "_er": 0.0002684960931078697,
+   "mech": "Statement",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4056378877337282771": {
+   "id": "4056378877337282771",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "",
+   "date": "2026-12-20T14:47:45Z",
+   "likes": 40,
+   "replies": 1,
+   "reposts": 2,
+   "quotes": 0,
+   "shares": 4,
+   "views": 459,
+   "url": "https://www.threads.com/@psico.maxi/post/DhLJxjqFijT",
+   "media": "link",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 40,
+     "replies": 1,
+     "reposts": 2,
+     "quotes": 0,
+     "views": 459
+    }
+   ],
+   "_score": 0.14923076923076922,
+   "_er": 0.00023561902048241625,
+   "mech": "Statement",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4053403959976879977": {
+   "id": "4053403959976879977",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "",
+   "date": "2026-12-16T12:17:08Z",
+   "likes": 10,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 1,
+   "views": 313,
+   "url": "https://www.threads.com/@psico.maxi/post/DhAlWz9lWdp",
+   "media": "link",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 10,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "views": 313
+    }
+   ],
+   "_score": 0.029230769230769234,
+   "_er": 5.479512104242238e-05,
+   "mech": "Statement",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4051282957763522194": {
+   "id": "4051282957763522194",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "",
+   "date": "2026-12-13T14:03:04Z",
+   "likes": 667,
+   "replies": 30,
+   "reposts": 33,
+   "quotes": 5,
+   "shares": 44,
+   "views": 9716,
+   "url": "https://www.threads.com/@psico.maxi/post/Dg5DGKuFq6S",
+   "media": "link",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 667,
+     "replies": 30,
+     "reposts": 33,
+     "quotes": 5,
+     "views": 9716
+    }
+   ],
+   "_score": 0.9476923076923076,
+   "_er": 0.004027441396618045,
+   "mech": "Statement",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4050819460688481549": {
+   "id": "4050819460688481549",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "¿Alguna vez sentiste que nunca eras suficiente?\n\nEl amor no consiste en encontrar a alguien perfecto ni en esperar que alguien te complete. Es poder decir: «Sí, te faltan cinco para el peso y, aun así, elijo estar acá».\n\nEl amor genuino reconoce la falta, no exige perfección y construye desde ahí. Y no hablo solamente del amor de pareja.\n\n👉 Enviáselo a esa persona que te quiere bien, aun así.\n\nDale, vamos a estar bien🍀",
+   "date": "2026-12-12T22:42:13Z",
+   "likes": 138,
+   "replies": 10,
+   "reposts": 6,
+   "quotes": 1,
+   "shares": 8,
+   "views": 1754,
+   "url": "https://www.threads.com/@psico.maxi/post/Dg3ZtZbk40N",
+   "media": "video",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 138,
+     "replies": 10,
+     "reposts": 6,
+     "quotes": 1,
+     "views": 1754
+    }
+   ],
+   "_score": 0.7153846153846153,
+   "_er": 0.0008493243761575469,
+   "mech": "Story",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4050595511420971665": {
+   "id": "4050595511420971665",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "Distintas categorías que atraviesan diciembre…\n\nAh! Y nunca te olvides que el humor también es salud\n\nDale\nVamos a estar bien🍀",
+   "date": "2026-12-12T15:17:16Z",
+   "likes": 42,
+   "replies": 4,
+   "reposts": 2,
+   "quotes": 0,
+   "shares": 1,
+   "views": 575,
+   "url": "https://www.threads.com/@psico.maxi/post/Dg2mygbCeqR",
+   "media": "video",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 42,
+     "replies": 4,
+     "reposts": 2,
+     "quotes": 0,
+     "views": 575
+    }
+   ],
+   "_score": 0.16461538461538464,
+   "_er": 0.00026301658100362746,
+   "mech": "One-liner",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4050075591597303393": {
+   "id": "4050075591597303393",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "",
+   "date": "2026-12-11T22:04:15Z",
+   "likes": 26,
+   "replies": 1,
+   "reposts": 1,
+   "quotes": 0,
+   "shares": 1,
+   "views": 331,
+   "url": "https://www.threads.com/@psico.maxi/post/Dg0wkrWoyZh",
+   "media": "link",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 26,
+     "replies": 1,
+     "reposts": 1,
+     "quotes": 0,
+     "views": 331
+    }
+   ],
+   "_score": 0.09384615384615386,
+   "_er": 0.00015342633891878268,
+   "mech": "Statement",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4050009497367630288": {
+   "id": "4050009497367630288",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "Reflexiones de fin de año….\n\n👉Aprender a tolerar la desaprobación ajena es parte fundamental del proceso de recuperación o fundación de la autonomía personal. Implica poder sostener nuestras decisiones, nuestros límites y nuestros deseos, aun cuando no sean del agrado de los demás.\n\nNo necesitamos que todos estén de acuerdo con nosotros para sentirnos legítimamente autorizados a vivir nuestra propia vida.\n\nAh, y nunca te olvides de que el humor también es salud.\n\nDale, vamos a estar bien🍀",
+   "date": "2026-12-11T19:52:58Z",
+   "likes": 70,
+   "replies": 2,
+   "reposts": 4,
+   "quotes": 0,
+   "shares": 4,
+   "views": 851,
+   "url": "https://www.threads.com/@psico.maxi/post/Dg0hi4TjlHQ",
+   "media": "video",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 70,
+     "replies": 2,
+     "reposts": 4,
+     "quotes": 0,
+     "views": 851
+    }
+   ],
+   "_score": 0.39692307692307693,
+   "_er": 0.0004164429199224101,
+   "mech": "Story",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4048618480278358032": {
+   "id": "4048618480278358032",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "¿Qué piensas? ¿Qué sientes? \nDime qué te gustaría que profundice y hagamos esta página entre todos \n\nDale\nVamos a estar bien🍀",
+   "date": "2026-12-09T21:49:14Z",
+   "likes": 61,
+   "replies": 11,
+   "reposts": 3,
+   "quotes": 0,
+   "shares": 7,
+   "views": 1107,
+   "url": "https://www.threads.com/@psico.maxi/post/DgvlQ6sEsgQ",
+   "media": "carousel",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 61,
+     "replies": 11,
+     "reposts": 3,
+     "quotes": 0,
+     "views": 1107
+    }
+   ],
+   "_score": 0.4046153846153846,
+   "_er": 0.0004109634078181679,
+   "mech": "Question to audience",
+   "cta": "Question / comments",
+   "stage": "Warm-up"
+  },
+  "4047913951862084745": {
+   "id": "4047913951862084745",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "",
+   "date": "2026-12-08T22:29:28Z",
+   "likes": 132,
+   "replies": 6,
+   "reposts": 11,
+   "quotes": 1,
+   "shares": 10,
+   "views": 2268,
+   "url": "https://www.threads.com/@psico.maxi/post/DgtFEreFlSJ",
+   "media": "link",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 132,
+     "replies": 6,
+     "reposts": 11,
+     "quotes": 1,
+     "views": 2268
+    }
+   ],
+   "_score": 0.7276923076923076,
+   "_er": 0.0008219268156363358,
+   "mech": "Statement",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4045491786608623758": {
+   "id": "4045491786608623758",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "Qué va a ser… Llegan esas fechas en las que hay que manejarse con más cuidado.\n\nOjalá haya paz, pero pasar las fiestas en paz no implica bancarse cualquier cosa, ¿no?\n\nEncontrar ese equilibrio en diciembre es todo un tema.\n\nAh, y nunca te olvides de que el humor también es salud.\n\nDale, vamos a estar bien🍀",
+   "date": "2026-12-05T14:17:03Z",
+   "likes": 84,
+   "replies": 4,
+   "reposts": 4,
+   "quotes": 1,
+   "shares": 0,
+   "views": 1470,
+   "url": "https://www.threads.com/@psico.maxi/post/DgkeViSkUCO",
+   "media": "image",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 84,
+     "replies": 4,
+     "reposts": 4,
+     "quotes": 1,
+     "views": 1470
+    }
+   ],
+   "_score": 0.543076923076923,
+   "_er": 0.0005095946256945281,
+   "mech": "Story",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4044331604156409853": {
+   "id": "4044331604156409853",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "El texto de este reel  que leo pertenece a @matthiasjbarker \n\nSanar las heridas vinculares implica un trabajo de registro personal, de elaboración en terapia y de transformación de nuestros patrones neurobiológicos.\n\nPero también implica el encuentro con otros. No necesitamos una multitud. A veces, todo comienza con un otro significativo.\n\nComo siempre les digo: el apego se sana con apego.\n\nDale, vamos a estar bien🍀",
+   "date": "2026-12-03T23:52:00Z",
+   "likes": 102,
+   "replies": 5,
+   "reposts": 3,
+   "quotes": 1,
+   "shares": 12,
+   "views": 1837,
+   "url": "https://www.threads.com/@psico.maxi/post/DggWiqLoOf9",
+   "media": "video",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 102,
+     "replies": 5,
+     "reposts": 3,
+     "quotes": 1,
+     "views": 1837
+    }
+   ],
+   "_score": 0.6430769230769231,
+   "_er": 0.0006082258435708885,
+   "mech": "Story",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4044260072246882947": {
+   "id": "4044260072246882947",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "Sanar no implica perder la capacidad de tolerar a los demás, sino aprender a distinguir qué cosas ya no estamos dispuestos a tolerar. Y las fiestas suelen poner a prueba ese aprendizaje.\n\nAh, y nunca te olvides de que el humor también es salud.\n\nDale, vamos a estar bien. 🍀",
+   "date": "2026-12-03T21:29:57Z",
+   "likes": 86,
+   "replies": 4,
+   "reposts": 5,
+   "quotes": 0,
+   "shares": 2,
+   "views": 1092,
+   "url": "https://www.threads.com/@psico.maxi/post/DggGRu5kjKD",
+   "media": "video",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 86,
+     "replies": 4,
+     "reposts": 5,
+     "quotes": 0,
+     "views": 1092
+    }
+   ],
+   "_score": 0.5361538461538462,
+   "_er": 0.0005205536499030127,
+   "mech": "Statement",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4043586055336369640": {
+   "id": "4043586055336369640",
+   "account": "psico.maxi",
+   "type": "post",
+   "text": "Que piensas?",
+   "date": "2026-12-02T23:11:58Z",
+   "likes": 71,
+   "replies": 7,
+   "reposts": 3,
+   "quotes": 2,
+   "shares": 4,
+   "views": 1286,
+   "url": "https://www.threads.com/@psico.maxi/post/DgdtBfvDB3o",
+   "media": "video",
+   "parentText": "",
+   "parentAuthor": "",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 71,
+     "replies": 7,
+     "reposts": 3,
+     "quotes": 2,
+     "views": 1286
+    }
+   ],
+   "_score": 0.47615384615384615,
+   "_er": 0.0004547995046521058,
+   "mech": "One-liner",
+   "cta": "Question / comments",
+   "stage": "Warm-up"
+  },
+  "4051283705431780183": {
+   "id": "4051283705431780183",
+   "account": "psico.maxi",
+   "type": "reply",
+   "text": "Que belleza de reel🍀",
+   "date": "2026-12-13T14:04:34Z",
+   "likes": 2,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "views": 319,
+   "url": "https://www.threads.com/@psico.maxi/post/Dg5DRDClutX",
+   "media": "text",
+   "parentText": "Y un día volví a casa, después de haber estado en casa... como le explico esto a mi corazón ♥️ 🥹🇻🇪🇦🇷",
+   "parentAuthor": "fulopcatherine",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 2,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "views": 319
+    }
+   ],
+   "mech": "Reply",
+   "cta": "None",
+   "stage": "Reach"
+  },
+  "4050011211630525694": {
+   "id": "4050011211630525694",
+   "account": "psico.maxi",
+   "type": "reply",
+   "text": "Lo haré",
+   "date": "2026-12-11T19:56:20Z",
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "views": 22,
+   "url": "https://www.threads.com/@psico.maxi/post/Dg0h701ljz-",
+   "media": "text",
+   "parentText": "Hola. Si, me gustaría que abordes la problemática de hija/o con TLP adulto que tuvo conductas sorpresivas violentas ilógicas y crueles para con el padre conviviente 3 semanas antes de q el padre se mudará, y luego de 3 años  de intentar acercamiento e intentar revincular, solo acepto regalos y charlas en donde ella es la protagonista, el padre fingió demencia hasta que dijo basta, y la hija, manifestó querer un encuentro, el padre le contesto que  coordinaran ambos, y ella no intento nada, .",
+   "parentAuthor": "mirnaesmirnarey",
+   "followers": 182498,
+   "topicTag": "",
+   "hashtags": [],
+   "history": [
+    {
+     "d": "2027-01-01",
+     "likes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "views": 22
+    }
+   ],
+   "mech": "Reply",
    "cta": "None",
    "stage": "Reach"
   }
@@ -2004,78 +3005,13 @@
     "url": "https://www.threads.com/@psico.maxi/post/DfvBg_ZFju9"
    },
    {
-    "id": "4030155393170427940",
-    "username": "veronicaglezval",
-    "isAuthor": false,
-    "text": "Increíble Maxi 😱",
-    "date": "2026-11-14T10:26:22Z",
-    "likes": 1,
-    "replies": 0,
-    "views": 0,
-    "depth": 1,
-    "parentId": "4029925841747854356",
-    "url": "https://www.threads.com/@veronicaglezval/post/Dft_Po3jFAk"
-   },
-   {
-    "id": "4031275478179502282",
-    "username": "angel_de_dulce",
-    "isAuthor": false,
-    "text": "@meta qué pasa con ustedes, yo no pido, yo exigo le regresen su cuenta a @psico.maxi , qué no tienen idea de la cantidad de personas que literal nos ha salvado de tanto?? ...necesitamos su restitución de cuenta en instagram",
-    "date": "2026-11-15T23:31:47Z",
-    "likes": 6,
-    "replies": 1,
-    "views": 0,
-    "depth": 1,
-    "parentId": "4029925841747854356",
-    "url": "https://www.threads.com/@angel_de_dulce/post/Dfx97BUodjK"
-   },
-   {
-    "id": "4031284600638943855",
-    "username": "psico.maxi",
-    "isAuthor": true,
-    "text": "🍀",
-    "date": "2026-11-15T23:49:54Z",
-    "likes": 2,
-    "replies": 0,
-    "views": 0,
-    "depth": 2,
-    "parentId": "4031275478179502282",
-    "url": "https://www.threads.com/@psico.maxi/post/Dfx__xRljJv"
-   },
-   {
-    "id": "4029952755732948100",
-    "username": "carmenalegre8",
-    "isAuthor": false,
-    "text": "VAMOS MAXI 🙏 ABRAZO 🙌",
-    "date": "2026-11-14T03:43:46Z",
-    "likes": 1,
-    "replies": 0,
-    "views": 0,
-    "depth": 1,
-    "parentId": "4029925841747854356",
-    "url": "https://www.threads.com/@carmenalegre8/post/DftRK4DEaSE"
-   },
-   {
-    "id": "4029936928184149174",
-    "username": "chi_quyvon",
-    "isAuthor": false,
-    "text": "Maxi confiemos en que todo se arreglará",
-    "date": "2026-11-14T03:12:19Z",
-    "likes": 5,
-    "replies": 0,
-    "views": 0,
-    "depth": 1,
-    "parentId": "4029925841747854356",
-    "url": "https://www.threads.com/@chi_quyvon/post/DftNkjfpSS2"
-   },
-   {
     "id": "4029960738164815874",
     "username": "psicobiointegral",
     "isAuthor": false,
     "text": "@meta @instagram @instagramforbusiness  le solicitamos tengan a bien restablecer la  cuenta de @psico.maxi  ya que es de vital importancia para su comunidad. Ojalá nos proporcionen una pronta y satisfactoria respuesta.",
     "date": "2026-11-14T03:59:38Z",
     "likes": 102,
-    "replies": 4,
+    "replies": 5,
     "views": 0,
     "depth": 1,
     "parentId": "4029925841747854356",
@@ -2134,6 +3070,19 @@
     "url": "https://www.threads.com/@mandy_descarg/post/DfvqrUmkeqZ"
    },
    {
+    "id": "4030288429849881166",
+    "username": "yuraimanadalf",
+    "isAuthor": false,
+    "text": "@meta necesitamos restablecer esta cuenta es perfil para ayudar a muchas personas a nivel emocional @instagram",
+    "date": "2026-11-14T14:50:42Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 2,
+    "parentId": "4029960738164815874",
+    "url": "https://www.threads.com/@yuraimanadalf/post/Dfudfk7kapO"
+   },
+   {
     "id": "4030402483587769708",
     "username": "mariaeugenial.cepparo",
     "isAuthor": false,
@@ -2147,59 +3096,137 @@
     "url": "https://www.threads.com/@mariaeugenial.cepparo/post/Dfu3bRwGeVs"
    },
    {
-    "id": "4031276267874416872",
-    "username": "mabarose",
+    "id": "4031275478179502282",
+    "username": "angel_de_dulce",
     "isAuthor": false,
-    "text": "Te esperamos pronto",
-    "date": "2026-11-15T23:33:21Z",
+    "text": "@meta qué pasa con ustedes, yo no pido, yo exigo le regresen su cuenta a @psico.maxi , qué no tienen idea de la cantidad de personas que literal nos ha salvado de tanto?? ...necesitamos su restitución de cuenta en instagram",
+    "date": "2026-11-15T23:31:47Z",
+    "likes": 6,
+    "replies": 1,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4029925841747854356",
+    "url": "https://www.threads.com/@angel_de_dulce/post/Dfx97BUodjK"
+   },
+   {
+    "id": "4031284600638943855",
+    "username": "psico.maxi",
+    "isAuthor": true,
+    "text": "🍀",
+    "date": "2026-11-15T23:49:54Z",
+    "likes": 2,
+    "replies": 0,
+    "views": 0,
+    "depth": 2,
+    "parentId": "4031275478179502282",
+    "url": "https://www.threads.com/@psico.maxi/post/Dfx__xRljJv"
+   },
+   {
+    "id": "4029936741344353742",
+    "username": "isai.quiroz.5895",
+    "isAuthor": false,
+    "text": "Muy raro, porque su cuenta no infringe ninguna regla, lo sigo hace tiempo.",
+    "date": "2026-11-14T03:11:57Z",
+    "likes": 57,
+    "replies": 1,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4029925841747854356",
+    "url": "https://www.threads.com/@isai.quiroz.5895/post/DftNh1fIB3O"
+   },
+   {
+    "id": "4030180224524465411",
+    "username": "elena_lacolo",
+    "isAuthor": false,
+    "text": "Yo igual, siempre respetuoso",
+    "date": "2026-11-14T11:15:43Z",
+    "likes": 19,
+    "replies": 0,
+    "views": 0,
+    "depth": 2,
+    "parentId": "4029936741344353742",
+    "url": "https://www.threads.com/@elena_lacolo/post/DfuE4-3lbUD"
+   },
+   {
+    "id": "4030992790049606232",
+    "username": "graciela_almada_gestalt",
+    "isAuthor": false,
+    "text": "Ahí estamos reclamando que te devuelvan la cuenta, eres muy necesario",
+    "date": "2026-11-15T14:10:08Z",
     "likes": 1,
     "replies": 0,
     "views": 0,
     "depth": 1,
     "parentId": "4029925841747854356",
-    "url": "https://www.threads.com/@mabarose/post/Dfx-GgyHfjo"
+    "url": "https://www.threads.com/@graciela_almada_gestalt/post/Dfw9pXfEUpY"
    },
    {
-    "id": "4030127958941116087",
-    "username": "evitamaripa",
+    "id": "4030983846451946881",
+    "username": "gabriela_dipa",
     "isAuthor": false,
-    "text": "Hecho ! Querido Maxi",
-    "date": "2026-11-14T09:31:52Z",
+    "text": "A veces se equivocan y la restituyen 24-48 hs",
+    "date": "2026-11-15T13:52:22Z",
     "likes": 1,
     "replies": 0,
     "views": 0,
     "depth": 1,
     "parentId": "4029925841747854356",
-    "url": "https://www.threads.com/@evitamaripa/post/Dft5AawDia3"
+    "url": "https://www.threads.com/@gabriela_dipa/post/Dfw7nOHGyWB"
    },
    {
-    "id": "4029932231140908385",
-    "username": "laly.elgueta",
+    "id": "4029952821532037073",
+    "username": "ana.martinez1966",
     "isAuthor": false,
-    "text": "La busque y no la encuentro",
-    "date": "2026-11-14T03:02:59Z",
-    "likes": 3,
+    "text": "Cómo se puede presionar para ayudarte a revertir esa situación? Me sumo, como mínima devolución a lo que tanto ayudas",
+    "date": "2026-11-14T03:43:54Z",
+    "likes": 2,
     "replies": 0,
     "views": 0,
     "depth": 1,
     "parentId": "4029925841747854356",
-    "url": "https://www.threads.com/@laly.elgueta/post/DftMgNCDR1h"
+    "url": "https://www.threads.com/@ana.martinez1966/post/DftRL1VAA_R"
+   },
+   {
+    "id": "4030349780311989035",
+    "username": "psicologa.solcatera",
+    "isAuthor": false,
+    "text": "Me paso en 2023,, tuve que abrirme una nueva. Supongo que ahora hay mas métodos para asegurarla ,ej doble autentificacion.",
+    "date": "2026-11-14T16:52:35Z",
+    "likes": 1,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4029925841747854356",
+    "url": "https://www.threads.com/@psicologa.solcatera/post/DfurcWAEdsr"
+   },
+   {
+    "id": "4029944908039421902",
+    "username": "mariainesburgos5",
+    "isAuthor": false,
+    "text": "No entiendo nada de eso pero te  apoyo! Dime que hago vecino de las tierras bajas.",
+    "date": "2026-11-14T03:28:11Z",
+    "likes": 4,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4029925841747854356",
+    "url": "https://www.threads.com/@mariainesburgos5/post/DftPYrUFX_O"
+   },
+   {
+    "id": "4030460572349994787",
+    "username": "lizmendezlife",
+    "isAuthor": false,
+    "text": "Abri otra cuenta. No te detengas y cuando la recuperes volves alli",
+    "date": "2026-11-14T20:32:43Z",
+    "likes": 1,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4029925841747854356",
+    "url": "https://www.threads.com/@lizmendezlife/post/DfvEolII5cj"
    }
   ],
   "4031305423177318252": [
-   {
-    "id": "4031371934444562382",
-    "username": "marce_reina63",
-    "isAuthor": false,
-    "text": "@meta devuelvan la cuenta de Instagram a @psico.maxi",
-    "date": "2026-11-16T02:43:25Z",
-    "likes": 1,
-    "replies": 0,
-    "views": 0,
-    "depth": 1,
-    "parentId": "4031305423177318252",
-    "url": "https://www.threads.com/@marce_reina63/post/DfyT2pODCfO"
-   },
    {
     "id": "4031666938308909549",
     "username": "drayoli_endovital",
@@ -2227,108 +3254,147 @@
     "url": "https://www.threads.com/@drayoli_endovital/post/DfzgH0VlkmX"
    },
    {
-    "id": "4031419801376989649",
-    "username": "miriamelena.dillon",
+    "id": "4031417017827152057",
+    "username": "lola.lopez.fire.in.blood",
     "isAuthor": false,
-    "text": "Todo va a estar bien.💜♾️",
-    "date": "2026-11-16T04:18:32Z",
+    "text": "Decinos de que forma podemos ayudar, no estas solo. Aqui un alma que te quiere.",
+    "date": "2026-11-16T04:13:00Z",
     "likes": 0,
     "replies": 0,
     "views": 0,
     "depth": 1,
     "parentId": "4031305423177318252",
-    "url": "https://www.threads.com/@miriamelena.dillon/post/DfyevMxjSHR"
+    "url": "https://www.threads.com/@lola.lopez.fire.in.blood/post/DfyeGsZDVC5"
    },
    {
-    "id": "4031696277716957225",
-    "username": "ciolicris",
+    "id": "4031643208044131965",
+    "username": "irene2025822",
     "isAuthor": false,
-    "text": "No tenes idea lo que extraño tus mensajes Max, nos ayudaron tanto, estoy muy triste 🥹",
-    "date": "2026-11-16T13:27:50Z",
+    "text": "Podés abrir una nueva cuenta en Instagram, o en Youtube, tiene solución.",
+    "date": "2026-11-16T11:42:24Z",
+    "likes": 4,
+    "replies": 1,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4031305423177318252",
+    "url": "https://www.threads.com/@irene2025822/post/DfzRiMcljZ9"
+   },
+   {
+    "id": "4031755988986375471",
+    "username": "lupita_cervantess",
+    "isAuthor": false,
+    "text": "Sí! YouTube! Ahí hay varios exponentes de su materia muy buenos !!!!!❤️🍀🍀🍀🍀🍀🍀",
+    "date": "2026-11-16T15:26:28Z",
+    "likes": 1,
+    "replies": 0,
+    "views": 0,
+    "depth": 2,
+    "parentId": "4031643208044131965",
+    "url": "https://www.threads.com/@lupita_cervantess/post/DfzrLX4li0v"
+   },
+   {
+    "id": "4031603627035032540",
+    "username": "nochegala",
+    "isAuthor": false,
+    "text": "Sí, de eso me dí cuenta. También te sigo desde hace mucho.",
+    "date": "2026-11-16T10:23:45Z",
+    "likes": 1,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4031305423177318252",
+    "url": "https://www.threads.com/@nochegala/post/DfzIiNwmXvc"
+   },
+   {
+    "id": "4031366714743680738",
+    "username": "coruja.branca",
+    "isAuthor": false,
+    "text": "Maxi y si te haces otra cuenta y cuando recuperes la tuya dejas la nueva de respaldo?",
+    "date": "2026-11-16T02:33:03Z",
+    "likes": 2,
+    "replies": 1,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4031305423177318252",
+    "url": "https://www.threads.com/@coruja.branca/post/DfySqr_oW7i"
+   },
+   {
+    "id": "4031367871557871203",
+    "username": "coruja.branca",
+    "isAuthor": false,
+    "text": "Y claro, la compartís acá y todos te seguimos allá...",
+    "date": "2026-11-16T02:35:21Z",
+    "likes": 3,
+    "replies": 0,
+    "views": 0,
+    "depth": 2,
+    "parentId": "4031366714743680738",
+    "url": "https://www.threads.com/@coruja.branca/post/DfyS7hXISZj"
+   },
+   {
+    "id": "4031626203295457130",
+    "username": "merymonti6",
+    "isAuthor": false,
+    "text": "Ojalá te la devuelvan! Ayudas a mucha gente!",
+    "date": "2026-11-16T11:08:37Z",
+    "likes": 1,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4031305423177318252",
+    "url": "https://www.threads.com/@merymonti6/post/DfzNqvilR9q"
+   },
+   {
+    "id": "4031852450034528125",
+    "username": "gracielameccia",
+    "isAuthor": false,
+    "text": "Abandonarnos , NO ES UNA OPCION",
+    "date": "2026-11-16T18:38:07Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4031305423177318252",
+    "url": "https://www.threads.com/@gracielameccia/post/Df0BHEPGK99"
+   },
+   {
+    "id": "4031350535357828080",
+    "username": "inari1510",
+    "isAuthor": false,
+    "text": "no estás silenciado. Ya ves, estás por acá🤷‍♀️ . Me pasó varias veces, en todas había tocado intereses a los cuales les convenía silenciarme. Siempre encontré el camino para volver y quienes querían escucharme, se acercaron. Tranquilo, te seguimos y... vamos a estar bien 😃",
+    "date": "2026-11-16T02:00:54Z",
     "likes": 2,
     "replies": 0,
     "views": 0,
     "depth": 1,
     "parentId": "4031305423177318252",
-    "url": "https://www.threads.com/@ciolicris/post/DfzdmdblXgp"
+    "url": "https://www.threads.com/@inari1510/post/DfyO_PxFYvw"
    },
    {
-    "id": "4031544874608505858",
-    "username": "claudiafaidutti",
+    "id": "4031427504191404063",
+    "username": "silvi_riq",
     "isAuthor": false,
-    "text": "Siempre hay una solución! Por ejemplo esta☝️🍀🫶 mientras se recupera la cta de Ig. 🤷‍♀️",
-    "date": "2026-11-16T08:27:02Z",
+    "text": "Nooo!! Cómo??? Hay cuenta de respaldo?",
+    "date": "2026-11-16T04:33:50Z",
     "likes": 0,
     "replies": 0,
     "views": 0,
     "depth": 1,
     "parentId": "4031305423177318252",
-    "url": "https://www.threads.com/@claudiafaidutti/post/Dfy7LQTFjQC"
+    "url": "https://www.threads.com/@silvi_riq/post/DfygfSlEXgf"
    },
    {
-    "id": "4031319222522320113",
-    "username": "ali.chiar",
+    "id": "4031797533811145601",
+    "username": "mdelsolsol",
     "isAuthor": false,
-    "text": "Aún no tenes respuesta, que pudo haber pasado... Te extrañamos Maxi...Abrazo 🫂",
-    "date": "2026-11-16T00:58:42Z",
-    "likes": 15,
-    "replies": 0,
-    "views": 0,
-    "depth": 1,
-    "parentId": "4031305423177318252",
-    "url": "https://www.threads.com/@ali.chiar/post/DfyH3lapZTx"
-   },
-   {
-    "id": "4031423158582064631",
-    "username": "saryta_ok",
-    "isAuthor": false,
-    "text": "Se te extraña @psico.maxi . Hoy domingo extrañe tus preguntas. No es justo lo que te esta pasando,y para nosotros,tus lectores que esperamos palabras de ayuda,para salir de donde no sabíamos como. Y escucharte o leer ese \" Dale, vamos a estar bien\".",
-    "date": "2026-11-16T04:25:12Z",
+    "text": "Lo siento mucho, eres un gran sicólogo. A mí me entró un virus, y no me dejaba hacer nada, y era de temu , osea está claro, de que se trata, costó eliminar pero mi hijo lo logró, saludos, bendiciones infinitas 🙏🫶💫",
+    "date": "2026-11-16T16:49:01Z",
     "likes": 0,
     "replies": 0,
     "views": 0,
     "depth": 1,
     "parentId": "4031305423177318252",
-    "url": "https://www.threads.com/@saryta_ok/post/DfyfgDakTX3"
-   },
-   {
-    "id": "4031311763672741984",
-    "username": "vir.niederle",
-    "isAuthor": false,
-    "text": "Si supieras las veces que me salvaste con tus posteos de instagram, la salud mental es un privilegio que hoy tengo, pero muchos no y profesionales como vos, que dejan pistas, pequeñas ayudas, son un salvavidas. Quizás sólo tengas que volver a empezar a juntar seguidores pero seguro, como a mi ayudaste a muchos...yo empecé de cero tantas veces que no recuerdo. Toma un descanso, unos mates, una llorada, sacudirse la tierra y seguir! Aquí te esperamos los que miramos tus videos siempre 💜🍀 Abrazo",
-    "date": "2026-11-16T00:43:53Z",
-    "likes": 51,
-    "replies": 1,
-    "views": 0,
-    "depth": 1,
-    "parentId": "4031305423177318252",
-    "url": "https://www.threads.com/@vir.niederle/post/DfyGLC0kThg"
-   },
-   {
-    "id": "4032932300567618153",
-    "username": "imma.iles",
-    "isAuthor": false,
-    "text": "Suscribo todo esto, palabra por palabra. A mí me ayudaste tantooooo, tantísimo, a poder seguir adelante, a entender. Solo confía, entre todos los que te seguimos conseguiremos que te devuelvan la cuenta o si no se dá, al menos que empieces una de cero donde todos volvamos a seguirte y el mal sea el menor. Mucho ánimo. Te abrazo y te agradezco por todo a la distancia.🫂❤️",
-    "date": "2026-11-18T06:23:36Z",
-    "likes": 0,
-    "replies": 0,
-    "views": 0,
-    "depth": 2,
-    "parentId": "4031311763672741984",
-    "url": "https://www.threads.com/@imma.iles/post/Df32o9aiCJp"
-   },
-   {
-    "id": "4031744933228783061",
-    "username": "madre_monolitica_",
-    "isAuthor": false,
-    "text": "Ánimos Maxi! Estamos con vos en este momento. Te abrazo con gratitud infinita por tanto!!!❤️",
-    "date": "2026-11-16T15:04:30Z",
-    "likes": 0,
-    "replies": 0,
-    "views": 0,
-    "depth": 1,
-    "parentId": "4031305423177318252",
-    "url": "https://www.threads.com/@madre_monolitica_/post/DfzoqfaFSXV"
+    "url": "https://www.threads.com/@mdelsolsol/post/Dfz0n7hG_uB"
    }
   ],
   "4030237152051089705": [
@@ -2794,150 +3860,98 @@
   ],
   "4031872729761995390": [
    {
-    "id": "4032304210019653169",
-    "username": "mariadel244mar",
+    "id": "4032337549309309572",
+    "username": "hadritaig32",
     "isAuthor": false,
-    "text": "Es una injusticia",
-    "date": "2026-11-17T09:35:41Z",
+    "text": "Siento lo que te paso,pero si haces el tema que comentas porque hay muchas personas adictas y es un problema muy serio",
+    "date": "2026-11-17T10:41:56Z",
     "likes": 0,
     "replies": 0,
     "views": 0,
     "depth": 1,
     "parentId": "4031872729761995390",
-    "url": "https://www.threads.com/@mariadel244mar/post/Df1n1CgiJYx"
+    "url": "https://www.threads.com/@hadritaig32/post/Df1vaMJDPKE"
    },
    {
-    "id": "4032348363458767537",
-    "username": "ragotinmariacristina",
+    "id": "4032099167123886110",
+    "username": "mariaq_1982",
     "isAuthor": false,
-    "text": "Maxi te veo tan transparente e inteligente, sincero y dedicado que.. TE QUIERO MAXI... NO TE VAMOS A DEJAR SOLO !!!",
-    "date": "2026-11-17T11:03:25Z",
+    "text": "Te pidieron dinero?..eso me suena raro.. Ojalá encuentres gente que sepa de esto y te pueda auxiliar.",
+    "date": "2026-11-17T02:48:18Z",
     "likes": 0,
     "replies": 0,
     "views": 0,
     "depth": 1,
     "parentId": "4031872729761995390",
-    "url": "https://www.threads.com/@ragotinmariacristina/post/Df1x3jmlmqx"
+    "url": "https://www.threads.com/@mariaq_1982/post/Df05NRbkVAe"
    },
    {
-    "id": "4032370176170930181",
-    "username": "veronicaglezval",
+    "id": "4032010191248939808",
+    "username": "taller.de.caro.brc",
     "isAuthor": false,
-    "text": "Y ahora que hacemos ,😱????",
-    "date": "2026-11-17T11:46:45Z",
+    "text": "Te acompaño de Argentina, lamento que hayas pasado por esto y contamos cómo podemos ayudarte.abrazo, vamos a estar bien",
+    "date": "2026-11-16T23:51:32Z",
     "likes": 0,
     "replies": 0,
     "views": 0,
     "depth": 1,
     "parentId": "4031872729761995390",
-    "url": "https://www.threads.com/@veronicaglezval/post/Df120-RjDAF"
+    "url": "https://www.threads.com/@taller.de.caro.brc/post/Df0k-gMJdsg"
    },
    {
-    "id": "4032562692057549811",
-    "username": "nancyeismendi",
+    "id": "4032702988515548073",
+    "username": "gracielatorriglia",
     "isAuthor": false,
-    "text": "Sr Maxi, a mi me ayudo mucho, con sus videos. Nose como podemos ayudarlo!! Le mando un abrazo! Quieri seguir escuchándolo. 🙏🙌🏻🤗",
-    "date": "2026-11-17T18:09:15Z",
+    "text": "Maxi..,como podemos ayudarte..?? Que te pase esto a vos.., que siempre nos estuviste ayudando a vivir... Voy a tratar de averiguar como se puede reabilitar tu cuenta.. No se que pueda hacer.., pero de alguna manera.., algo se podrá hacer entre toodos... Primero a salvo.., Dalee.. Vamos a estar bien..!!!",
+    "date": "2026-11-17T22:47:59Z",
     "likes": 0,
     "replies": 0,
     "views": 0,
     "depth": 1,
     "parentId": "4031872729761995390",
-    "url": "https://www.threads.com/@nancyeismendi/post/Df2imcqlUvz"
+    "url": "https://www.threads.com/@gracielatorriglia/post/Df3CgB7IBup"
    },
    {
-    "id": "4032555529426506626",
-    "username": "anatamayo.art",
+    "id": "4032382268953967366",
+    "username": "margaritavergara.creceysana",
     "isAuthor": false,
-    "text": "Muy triste! Injusto y desproporcionado, de acuerdo. Decisiones tomadas por máquinas! Lo siento mucho, Maxi. Nos encanta escucharte",
-    "date": "2026-11-17T17:55:01Z",
+    "text": "Maxi.. lo siento.. habría que hacer una entrada a las plataformas de redes libres. eticadigitalchile en ig te puede ayudar.",
+    "date": "2026-11-17T12:10:47Z",
     "likes": 0,
     "replies": 0,
     "views": 0,
     "depth": 1,
     "parentId": "4031872729761995390",
-    "url": "https://www.threads.com/@anatamayo.art/post/Df2g-N8gROC"
+    "url": "https://www.threads.com/@margaritavergara.creceysana/post/Df15k8jlbsG"
    },
    {
-    "id": "4031891348605897531",
-    "username": "glen_glen_moreno",
+    "id": "4031946056036093364",
+    "username": "anamariafernandez123",
     "isAuthor": false,
-    "text": "@jousfit talvez lo puedes orientar con un contacto",
-    "date": "2026-11-16T19:55:24Z",
+    "text": "Con razón estaba yo buscando toda la tarde tu cuenta poniendo tu nombre buscando la de todas maneras si no me salías y yo decía pero cómo puede ser, cuánto lo siento, porque tu contenido es buenísimo",
+    "date": "2026-11-16T21:44:06Z",
     "likes": 0,
     "replies": 0,
     "views": 0,
     "depth": 1,
     "parentId": "4031872729761995390",
-    "url": "https://www.threads.com/@glen_glen_moreno/post/Df0J9HWoAs7"
+    "url": "https://www.threads.com/@anamariafernandez123/post/Df0WZNnkY20"
    },
    {
-    "id": "4032145986645164132",
-    "username": "andreagonzalez6306",
+    "id": "4031976616691821435",
+    "username": "tukymolina",
     "isAuthor": false,
-    "text": "Para lo que sea Maxi estoy y estamos !",
-    "date": "2026-11-17T04:21:20Z",
+    "text": "Hola Maxi, escuchándote recordé que ese mismo descarte que hicieron con tu cuenta tambien se lo sufre para buscar trabajo. Hoy a los cvs  no los mira nadie. Es la ia la que descarta o selecciona. Todo absolutamente impersonalizado. Una pena",
+    "date": "2026-11-16T22:44:49Z",
     "likes": 0,
     "replies": 0,
     "views": 0,
     "depth": 1,
     "parentId": "4031872729761995390",
-    "url": "https://www.threads.com/@andreagonzalez6306/post/Df1D2lggIBk"
-   },
-   {
-    "id": "4031962600032968273",
-    "username": "fatimalopezmoreira",
-    "isAuthor": false,
-    "text": "Te admiro querido colega. Siento tanto. 😞",
-    "date": "2026-11-16T22:16:58Z",
-    "likes": 1,
-    "replies": 1,
-    "views": 0,
-    "depth": 1,
-    "parentId": "4031872729761995390",
-    "url": "https://www.threads.com/@fatimalopezmoreira/post/Df0aJ9aoB5R"
-   },
-   {
-    "id": "4032722120245523202",
-    "username": "josemendez4017",
-    "isAuthor": false,
-    "text": "Es la misma sensación. No sientas tanto, que aún se pueda, tal vez, no creo tanto en los milagros, pero ahora quiero creer",
-    "date": "2026-11-17T23:26:00Z",
-    "likes": 0,
-    "replies": 0,
-    "views": 0,
-    "depth": 2,
-    "parentId": "4031962600032968273",
-    "url": "https://www.threads.com/@josemendez4017/post/Df3G2bvGDMC"
-   },
-   {
-    "id": "4032227444551754734",
-    "username": "lucialopezuy",
-    "isAuthor": false,
-    "text": "Además de decirte lo valiosos que son tus aportes para la Psico educacion y lo divina persona que sos @psico.maxi , cómo podemos ayudarte! @meta",
-    "date": "2026-11-17T07:03:10Z",
-    "likes": 1,
-    "replies": 0,
-    "views": 0,
-    "depth": 1,
-    "parentId": "4031872729761995390",
-    "url": "https://www.threads.com/@lucialopezuy/post/Df1WX9GFqPu"
+    "url": "https://www.threads.com/@tukymolina/post/Df0dV7cmOt7"
    }
   ],
   "4032722712480451491": [
-   {
-    "id": "4032762666482490790",
-    "username": "ali.chiar",
-    "isAuthor": false,
-    "text": "Estoy con vos Maxi !!!! Vamos a estar bien ❤️",
-    "date": "2026-11-18T00:46:34Z",
-    "likes": 7,
-    "replies": 0,
-    "views": 0,
-    "depth": 1,
-    "parentId": "4032722712480451491",
-    "url": "https://www.threads.com/@ali.chiar/post/Df3QEdXJV2m"
-   },
    {
     "id": "4032822175216465365",
     "username": "albagriselcorrea",
@@ -2952,108 +3966,147 @@
     "url": "https://www.threads.com/@albagriselcorrea/post/Df3dmbMGHXV"
    },
    {
-    "id": "4032738056755097731",
-    "username": "castrob01",
+    "id": "4032983672637929306",
+    "username": "sandoc60",
     "isAuthor": false,
-    "text": "🤍 abrazos querido Maxi! 🤍",
-    "date": "2026-11-17T23:57:40Z",
-    "likes": 1,
-    "replies": 0,
-    "views": 0,
-    "depth": 1,
-    "parentId": "4032722712480451491",
-    "url": "https://www.threads.com/@castrob01/post/Df3KeVxFjCD"
-   },
-   {
-    "id": "4032784109676608984",
-    "username": "maeleram",
-    "isAuthor": false,
-    "text": "Dale, vamos a estar bien 🍀\n. . . . . . . . . . . . . . . .",
-    "date": "2026-11-18T01:29:10Z",
-    "likes": 1,
-    "replies": 0,
-    "views": 0,
-    "depth": 1,
-    "parentId": "4032722712480451491",
-    "url": "https://www.threads.com/@maeleram/post/Df3U8f5HT3Y"
-   },
-   {
-    "id": "4032789263595324335",
-    "username": "alejandracontegrand",
-    "isAuthor": false,
-    "text": "Maxi dale!! Adelante, vamos a estar ❤️‍🩹 bien!!!",
-    "date": "2026-11-18T01:39:24Z",
-    "likes": 1,
-    "replies": 0,
-    "views": 0,
-    "depth": 1,
-    "parentId": "4032722712480451491",
-    "url": "https://www.threads.com/@alejandracontegrand/post/Df3WHf2m8Ov"
-   },
-   {
-    "id": "4032766802283952105",
-    "username": "yanetmoreira38",
-    "isAuthor": false,
-    "text": "Gracias Maxi,ojala muy pronto puedas recuperar esa cuenta. Es muy valioso tu trabajo y lo agradezco",
-    "date": "2026-11-18T00:54:47Z",
-    "likes": 8,
-    "replies": 0,
-    "views": 0,
-    "depth": 1,
-    "parentId": "4032722712480451491",
-    "url": "https://www.threads.com/@yanetmoreira38/post/Df3RApIH3fp"
-   },
-   {
-    "id": "4033199154863874763",
-    "username": "9veronicacifuentes",
-    "isAuthor": false,
-    "text": "No deberíamos usar la IA para que no crezca somos nosotros  mismos que le estamos  dando ese poder ,  revelémonos !!!",
-    "date": "2026-11-18T15:13:47Z",
-    "likes": 1,
-    "replies": 0,
-    "views": 0,
-    "depth": 1,
-    "parentId": "4032722712480451491",
-    "url": "https://www.threads.com/@9veronicacifuentes/post/Df4zUM2ESLL"
-   },
-   {
-    "id": "4032741312483037226",
-    "username": "montoyasandovalmonique",
-    "isAuthor": false,
-    "text": "Dale, vamos a estar bien!!",
-    "date": "2026-11-18T00:04:08Z",
-    "likes": 1,
-    "replies": 0,
-    "views": 0,
-    "depth": 1,
-    "parentId": "4032722712480451491",
-    "url": "https://www.threads.com/@montoyasandovalmonique/post/Df3LNt5mBAq"
-   },
-   {
-    "id": "4033200678034743684",
-    "username": "susana1624sola",
-    "isAuthor": false,
-    "text": "Dale vamos a estar bien❤️❤️💚❤️",
-    "date": "2026-11-18T15:16:49Z",
+    "text": "Maxi, dale, vamos a estar bien. Te abrazo en la distancia, me ayudaste mucho sin conocerme.",
+    "date": "2026-11-18T08:05:40Z",
     "likes": 0,
     "replies": 0,
     "views": 0,
     "depth": 1,
     "parentId": "4032722712480451491",
-    "url": "https://www.threads.com/@susana1624sola/post/Df4zqXaICGE"
+    "url": "https://www.threads.com/@sandoc60/post/Df4CUhYiLda"
    },
    {
-    "id": "4033059062921600123",
-    "username": "marielcarballal",
+    "id": "4033428118630599592",
+    "username": "velosocandela",
     "isAuthor": false,
-    "text": "Dale Maxi ! Vamos a estar bien !!!",
-    "date": "2026-11-18T10:35:27Z",
+    "text": "Vamos maxi! Vamos a estar bien🍀",
+    "date": "2026-11-18T22:48:42Z",
     "likes": 0,
     "replies": 0,
     "views": 0,
     "depth": 1,
     "parentId": "4032722712480451491",
-    "url": "https://www.threads.com/@marielcarballal/post/Df4TdmDnJx7"
+    "url": "https://www.threads.com/@velosocandela/post/Df5nYD-DIuo"
+   },
+   {
+    "id": "4033106328985650150",
+    "username": "lilianabeatrizmucci",
+    "isAuthor": false,
+    "text": "Todo va a pasar ! Vamos a estar bien ! Te seguimos porque lo que recibimos de vos es ayuda , sin interés , muchos gracias a vos podemos seguir caminando ! Abrazo fuerte y toda la energía para seguir !",
+    "date": "2026-11-18T12:09:21Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4032722712480451491",
+    "url": "https://www.threads.com/@lilianabeatrizmucci/post/Df4eNaAkcPm"
+   },
+   {
+    "id": "4033333222185042409",
+    "username": "perlaelizabethromero",
+    "isAuthor": false,
+    "text": "Ojalá pronto se solucione todo. Nos ayudas mucho Maxi...",
+    "date": "2026-11-18T19:40:09Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4032722712480451491",
+    "url": "https://www.threads.com/@perlaelizabethromero/post/Df5RzIxHwHp"
+   },
+   {
+    "id": "4032767264151233452",
+    "username": "saryta_ok",
+    "isAuthor": false,
+    "text": "Junto a vos Maxi. Dale,vamos a estar bien",
+    "date": "2026-11-18T00:55:42Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4032722712480451491",
+    "url": "https://www.threads.com/@saryta_ok/post/Df3RHXRjuOs"
+   },
+   {
+    "id": "4033053139943217709",
+    "username": "florcitaceva",
+    "isAuthor": false,
+    "text": "Nuestra mayor resistencia es la humanidad y la red con otros",
+    "date": "2026-11-18T10:23:41Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4032722712480451491",
+    "url": "https://www.threads.com/@florcitaceva/post/Df4SHZ2ltot"
+   },
+   {
+    "id": "4032874550487971160",
+    "username": "daniel.cavil",
+    "isAuthor": false,
+    "text": "Lamento mucho lo sucedido !",
+    "date": "2026-11-18T04:28:51Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4032722712480451491",
+    "url": "https://www.threads.com/@daniel.cavil/post/Df3pgldjHVY"
+   },
+   {
+    "id": "4032767783851838650",
+    "username": "mariainesburgos5",
+    "isAuthor": false,
+    "text": "Bots, un síntoma de la decadencia de la civilización occidental(otra vez), según los analistas nos quedan 200 años.",
+    "date": "2026-11-18T00:56:44Z",
+    "likes": 6,
+    "replies": 1,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4032722712480451491",
+    "url": "https://www.threads.com/@mariainesburgos5/post/Df3RO7SIMy6"
+   },
+   {
+    "id": "4033471232384488108",
+    "username": "sandraranda5",
+    "isAuthor": false,
+    "text": "Tantos?",
+    "date": "2026-11-19T00:14:21Z",
+    "likes": 0,
+    "replies": 1,
+    "views": 0,
+    "depth": 2,
+    "parentId": "4032767783851838650",
+    "url": "https://www.threads.com/@sandraranda5/post/Df5xLcyCNKs"
+   },
+   {
+    "id": "4033814878657889295",
+    "username": "mariainesburgos5",
+    "isAuthor": false,
+    "text": "Según los analistas. Yo soy Licenciada en Historia, diría que menos... Pero los analistas sabrán :)",
+    "date": "2026-11-19T11:37:07Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 3,
+    "parentId": "4033471232384488108",
+    "url": "https://www.threads.com/@mariainesburgos5/post/Df6_UKUFsQP"
+   },
+   {
+    "id": "4034063418894127525",
+    "username": "adrianitacurcio",
+    "isAuthor": false,
+    "text": "Del apego se sale con apego!",
+    "date": "2026-11-19T19:50:55Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4032722712480451491",
+    "url": "https://www.threads.com/@adrianitacurcio/post/Df7305clRGl"
    }
   ],
   "4037428748898896576": [
@@ -3173,6 +4226,138 @@
     "depth": 1,
     "parentId": "4037428748898896576",
     "url": "https://www.threads.com/@gabriela.sanabria.94/post/DgIO1tnEbMW"
+   }
+  ],
+  "4051282957763522194": [
+   {
+    "id": "4051294386360747144",
+    "username": "marialuzromerocano",
+    "isAuthor": false,
+    "text": "Una de las ventajas de tener más de 50 años 🤣😂🤣",
+    "date": "2026-12-13T14:25:47Z",
+    "likes": 4,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4051282957763522194",
+    "url": "https://www.threads.com/@marialuzromerocano/post/Dg5FsebkQSI"
+   },
+   {
+    "id": "4051598204653851161",
+    "username": "rubeneduardociufici",
+    "isAuthor": false,
+    "text": "Ual cuál x😜😜😜",
+    "date": "2026-12-14T00:29:25Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4051282957763522194",
+    "url": "https://www.threads.com/@rubeneduardociufici/post/Dg6KxnRANIZ"
+   },
+   {
+    "id": "4051566731788894456",
+    "username": "greisinthecube",
+    "isAuthor": false,
+    "text": "Me encantó!!! Es así nomás!!",
+    "date": "2026-12-13T23:26:53Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4051282957763522194",
+    "url": "https://www.threads.com/@greisinthecube/post/Dg6Dnn4EUD4"
+   },
+   {
+    "id": "4051688600529059591",
+    "username": "silvia_broin",
+    "isAuthor": false,
+    "text": "Claaaaaaaa!!!! Llevoooo",
+    "date": "2026-12-14T03:29:01Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4051282957763522194",
+    "url": "https://www.threads.com/@silvia_broin/post/Dg6fVC_CL8H"
+   },
+   {
+    "id": "4051404949480973476",
+    "username": "martha_martinez_mendez",
+    "isAuthor": false,
+    "text": "👌👌👌👍🏻👍🏻👍🏻",
+    "date": "2026-12-13T18:05:27Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4051282957763522194",
+    "url": "https://www.threads.com/@martha_martinez_mendez/post/Dg5e1YXEqSk"
+   },
+   {
+    "id": "4052043134032690184",
+    "username": "claudia_gonzalez_mattas",
+    "isAuthor": false,
+    "text": "Es verdad . Jajaaaaaaaaaaa me alegra el día",
+    "date": "2026-12-14T15:13:24Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4051282957763522194",
+    "url": "https://www.threads.com/@claudia_gonzalez_mattas/post/Dg7v8MClDwI"
+   },
+   {
+    "id": "4051538257405700370",
+    "username": "rosario.lopez.54390876",
+    "isAuthor": false,
+    "text": "Cierto!",
+    "date": "2026-12-13T22:30:19Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4051282957763522194",
+    "url": "https://www.threads.com/@rosario.lopez.54390876/post/Dg59JRCkmkS"
+   },
+   {
+    "id": "4051431498344406858",
+    "username": "miriammoreno4132",
+    "isAuthor": false,
+    "text": "Uhhh que golpe de realidad 😅🤣 me pase de boluda ☺️😚",
+    "date": "2026-12-13T18:58:12Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4051282957763522194",
+    "url": "https://www.threads.com/@miriammoreno4132/post/Dg5k3t6pZ9K"
+   },
+   {
+    "id": "4051327357037956377",
+    "username": "gabiruperti",
+    "isAuthor": false,
+    "text": "Muy bueno 🤣👏🏻",
+    "date": "2026-12-13T15:31:17Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4051282957763522194",
+    "url": "https://www.threads.com/@gabiruperti/post/Dg5NMQxEc0Z"
+   },
+   {
+    "id": "4051982922585339279",
+    "username": "german_asis",
+    "isAuthor": false,
+    "text": "Las redes nos potencian en todo sentido",
+    "date": "2026-12-14T13:13:47Z",
+    "likes": 0,
+    "replies": 0,
+    "views": 0,
+    "depth": 1,
+    "parentId": "4051282957763522194",
+    "url": "https://www.threads.com/@german_asis/post/Dg7iP_wpfWP"
    }
   ]
  }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:29:45Z",
+ "updated": "2027-01-01T13:33:23Z",
  "brands": {
   "ines": {
    "name": "Inés (Spanish, psychologist)"
@@ -30,10 +30,10 @@
    ],
    "own": "",
    "fullName": "Elizabeth Clapés",
-   "followers": 225339,
-   "lastFetched": "2026-12-01T23:06:17Z",
-   "posts": 64,
-   "replies": 41,
+   "followers": 224995,
+   "lastFetched": "2027-01-01T13:09:31Z",
+   "posts": 65,
+   "replies": 42,
    "commentThreads": 0
   },
   {
@@ -45,11 +45,11 @@
    ],
    "own": "",
    "fullName": "Maxi McCoubrey | Psicólogo Clínico",
-   "followers": 181834,
-   "lastFetched": "2026-12-01T23:06:35Z",
-   "posts": 39,
-   "replies": 19,
-   "commentThreads": 8
+   "followers": 182498,
+   "lastFetched": "2027-01-01T13:10:12Z",
+   "posts": 65,
+   "replies": 21,
+   "commentThreads": 9
   },
   {
    "handle": "enric_corbera",
@@ -60,10 +60,10 @@
    ],
    "own": "",
    "fullName": "Enric Corbera - Bioneuroemoción®",
-   "followers": 316406,
-   "lastFetched": "2026-12-01T23:07:59Z",
-   "posts": 48,
-   "replies": 30,
+   "followers": 317955,
+   "lastFetched": "2027-01-01T13:12:15Z",
+   "posts": 79,
+   "replies": 31,
    "commentThreads": 3
   },
   {
@@ -75,7 +75,7 @@
    "own": "",
    "fullName": "Yulia",
    "followers": 6984,
-   "lastFetched": "2026-11-20T14:09:45Z",
+   "lastFetched": "2027-01-01T13:12:24Z",
    "posts": 30,
    "replies": 30,
    "commentThreads": 5
@@ -88,8 +88,8 @@
    ],
    "own": "",
    "fullName": "Psicóloga Brenda Benavides",
-   "followers": 184565,
-   "lastFetched": "2026-12-01T23:08:54Z",
+   "followers": 184255,
+   "lastFetched": "2027-01-01T13:13:08Z",
    "posts": 3,
    "replies": 0,
    "commentThreads": 3
@@ -102,10 +102,10 @@
    ],
    "own": "",
    "fullName": "Dr. Rodrigo Arteaga",
-   "followers": 371983,
-   "lastFetched": "2026-12-01T23:10:12Z",
-   "posts": 71,
-   "replies": 51,
+   "followers": 374666,
+   "lastFetched": "2027-01-01T13:14:04Z",
+   "posts": 109,
+   "replies": 64,
    "commentThreads": 0
   },
   {
@@ -116,10 +116,10 @@
    ],
    "own": "",
    "fullName": "heyismail.co",
-   "followers": 38986,
-   "lastFetched": "2026-12-01T23:11:19Z",
-   "posts": 36,
-   "replies": 35,
+   "followers": 40841,
+   "lastFetched": "2027-01-01T13:15:04Z",
+   "posts": 72,
+   "replies": 38,
    "commentThreads": 0
   },
   {
@@ -129,11 +129,11 @@
     "jeff"
    ],
    "own": "",
-   "fullName": "Joshua Lindsey | Burnout Recovery & Career Strategy",
-   "followers": 31166,
-   "lastFetched": "2026-12-01T23:14:59Z",
-   "posts": 45,
-   "replies": 70,
+   "fullName": "Joshua Lindsey | Career Strategy",
+   "followers": 31247,
+   "lastFetched": "2027-01-01T13:18:27Z",
+   "posts": 66,
+   "replies": 110,
    "commentThreads": 0
   },
   {
@@ -144,10 +144,10 @@
    ],
    "own": "",
    "fullName": "Dan Rosenfeld • Dating Coach & Psychologist",
-   "followers": 53343,
-   "lastFetched": "2026-12-01T23:15:33Z",
-   "posts": 10,
-   "replies": 58,
+   "followers": 54042,
+   "lastFetched": "2027-01-01T13:19:40Z",
+   "posts": 23,
+   "replies": 100,
    "commentThreads": 0
   },
   {
@@ -157,7 +157,7 @@
    "own": "ines",
    "fullName": "Inés Quintanilla",
    "followers": 1541,
-   "lastFetched": "2026-12-01T23:15:36Z",
+   "lastFetched": "2027-01-01T13:19:43Z",
    "posts": 49,
    "replies": 17,
    "commentThreads": 0
@@ -169,7 +169,7 @@
    "own": "jeff",
    "fullName": "Jeff Navarro",
    "followers": 38,
-   "lastFetched": "2026-12-01T23:16:20Z",
+   "lastFetched": "2027-01-01T13:19:47Z",
    "posts": 49,
    "replies": 6,
    "commentThreads": 0
@@ -182,9 +182,9 @@
    ],
    "own": "",
    "fullName": "Self Love. Dating. Relationships. God.",
-   "followers": 521394,
-   "lastFetched": "2026-12-01T23:16:48Z",
-   "posts": 57,
+   "followers": 521117,
+   "lastFetched": "2027-01-01T13:20:14Z",
+   "posts": 75,
    "replies": 1,
    "commentThreads": 0
   },
@@ -196,14 +196,54 @@
    ],
    "own": "",
    "fullName": "Danish Bashir",
-   "followers": 147555,
-   "lastFetched": "2026-12-01T23:17:57Z",
-   "posts": 102,
+   "followers": 149898,
+   "lastFetched": "2027-01-01T13:21:33Z",
+   "posts": 137,
    "replies": 6,
    "commentThreads": 0
   }
  ],
  "reports": [
+  {
+   "path": "reports/jeff_navarroo/2027-01-01-1333-own-jeff.md",
+   "title": "Own account review",
+   "accounts": [
+    "jeff_navarroo"
+   ],
+   "brand": "jeff",
+   "focus": "own",
+   "scope": "single",
+   "created": "2027-01-01T13:33:23Z",
+   "requestedBy": "scheduled digest"
+  },
+  {
+   "path": "reports/quintanilla_iness/2027-01-01-1332-own-ines.md",
+   "title": "Own account review",
+   "accounts": [
+    "quintanilla_iness"
+   ],
+   "brand": "ines",
+   "focus": "own",
+   "scope": "single",
+   "created": "2027-01-01T13:32:15Z",
+   "requestedBy": "scheduled digest"
+  },
+  {
+   "path": "reports/all-jeff/2027-01-01-1327-full-jeff.md",
+   "title": "Full analysis - all Jeff's competitors",
+   "accounts": [
+    "heyismail.co",
+    "joshuatlindsey",
+    "dr.dan.phd",
+    "stephanspeaks",
+    "narcabusecoach"
+   ],
+   "brand": "jeff",
+   "focus": "full",
+   "scope": "all",
+   "created": "2027-01-01T13:27:38Z",
+   "requestedBy": "scheduled digest"
+  },
   {
    "path": "reports/jeff_navarroo/2026-12-01-2329-own-jeff.md",
    "title": "Own account review",
@@ -517,10 +557,10 @@
   }
  ],
  "usage": {
-  "month": "2026-12",
-  "spent": 1.73,
+  "month": "2027-01",
+  "spent": 1.85,
   "budget": 5,
-  "apify": 0.57,
+  "apify": 0.68,
   "claude": 1.16,
   "apifyBudget": 4.8,
   "claudeBudget": 5

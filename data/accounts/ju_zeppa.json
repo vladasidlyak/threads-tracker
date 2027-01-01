@@ -5,7 +5,7 @@
   "bio": "Hola, soy Yulia, una rusa enamorada de español y todo relacionado con este idioma bello, soy políglota y maestra de idiomas, me encanta viajar🥰",
   "url": "https://www.threads.com/@ju_zeppa",
   "followers": 6984,
-  "lastFetched": "2026-11-20T14:09:45Z"
+  "lastFetched": "2027-01-01T13:12:24Z"
  },
  "followersHistory": [
   {
@@ -43,7 +43,9 @@
    ],
    "mech": "Statement",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.9833333333333333,
+   "_er": 0.08304696449026346
   },
   "4031838667492529724": {
    "id": "4031838667492529724",
@@ -74,7 +76,9 @@
    ],
    "mech": "One-liner",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.06833333333333333,
+   "_er": 0.001718213058419244
   },
   "4031838126150465545": {
    "id": "4031838126150465545",
@@ -105,7 +109,9 @@
    ],
    "mech": "One-liner",
    "cta": "None",
-   "stage": "Reach"
+   "stage": "Reach",
+   "_score": 0.7083333333333333,
+   "_er": 0.01474799541809851
   },
   "4031837788584480729": {
    "id": "4031837788584480729",
@@ -136,7 +142,9 @@
    ],
    "mech": "Statement",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.9233333333333333,
+   "_er": 0.05670103092783505
   },
   "4031836475347932912": {
    "id": "4031836475347932912",
@@ -167,7 +175,9 @@
    ],
    "mech": "Question to audience",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.48833333333333334,
+   "_er": 0.009306987399770905
   },
   "4031836087005699575": {
    "id": "4031836087005699575",
@@ -198,7 +208,9 @@
    ],
    "mech": "Statement",
    "cta": "None",
-   "stage": "Reach"
+   "stage": "Reach",
+   "_score": 0.021666666666666667,
+   "_er": 0.001145475372279496
   },
   "4031835212149420734": {
    "id": "4031835212149420734",
@@ -229,7 +241,9 @@
    ],
    "mech": "Question to audience",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.06666666666666667,
+   "_er": 0.001718213058419244
   },
   "4030286774358212341": {
    "id": "4030286774358212341",
@@ -260,7 +274,9 @@
    ],
    "mech": "Statement",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.25166666666666665,
+   "_er": 0.005154639175257732
   },
   "4030286166301544072": {
    "id": "4030286166301544072",
@@ -291,7 +307,9 @@
    ],
    "mech": "Statement",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.19333333333333333,
+   "_er": 0.004581901489117984
   },
   "4030285770015324892": {
    "id": "4030285770015324892",
@@ -322,7 +340,9 @@
    ],
    "mech": "Statement",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.415,
+   "_er": 0.0074455899198167235
   },
   "4030285398945245500": {
    "id": "4030285398945245500",
@@ -353,7 +373,9 @@
    ],
    "mech": "Statement",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.7733333333333334,
+   "_er": 0.021334478808705613
   },
   "4030285160062873124": {
    "id": "4030285160062873124",
@@ -384,7 +406,9 @@
    ],
    "mech": "One-liner",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.37666666666666665,
+   "_er": 0.007302405498281787
   },
   "4030284878406989371": {
    "id": "4030284878406989371",
@@ -415,7 +439,9 @@
    ],
    "mech": "Statement",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.26,
+   "_er": 0.005297823596792669
   },
   "4030284618880215065": {
    "id": "4030284618880215065",
@@ -446,7 +472,9 @@
    ],
    "mech": "Situation + question",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.8799999999999999,
+   "_er": 0.030355097365406643
   },
   "4028841887632969209": {
    "id": "4028841887632969209",
@@ -477,7 +505,9 @@
    ],
    "mech": "Statement",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.44833333333333336,
+   "_er": 0.008447880870561282
   },
   "4028839438419448250": {
    "id": "4028839438419448250",
@@ -508,7 +538,9 @@
    ],
    "mech": "Statement",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.12,
+   "_er": 0.004152348224513173
   },
   "4028248956836456812": {
    "id": "4028248956836456812",
@@ -539,7 +571,9 @@
    ],
    "mech": "Question to audience",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.7583333333333333,
+   "_er": 0.028350515463917526
   },
   "4028248215761713161": {
    "id": "4028248215761713161",
@@ -570,7 +604,9 @@
    ],
    "mech": "One-liner",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.5766666666666667,
+   "_er": 0.011454753722794959
   },
   "4028247412913208911": {
    "id": "4028247412913208911",
@@ -601,7 +637,9 @@
    ],
    "mech": "One-liner",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.3433333333333334,
+   "_er": 0.005870561282932417
   },
   "4027362494863618224": {
    "id": "4027362494863618224",
@@ -632,7 +670,9 @@
    ],
    "mech": "Story",
    "cta": "None",
-   "stage": "Reach"
+   "stage": "Reach",
+   "_score": 0.45333333333333337,
+   "_er": 0.006586483390607102
   },
   "4026644524692667736": {
    "id": "4026644524692667736",
@@ -663,7 +703,9 @@
    ],
    "mech": "Statement",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.7583333333333333,
+   "_er": 0.01474799541809851
   },
   "4026628067795624192": {
    "id": "4026628067795624192",
@@ -694,7 +736,9 @@
    ],
    "mech": "Story",
    "cta": "None",
-   "stage": "Reach"
+   "stage": "Reach",
+   "_score": 0.85,
+   "_er": 0.02906643757159221
   },
   "4026623634466662899": {
    "id": "4026623634466662899",
@@ -725,7 +769,9 @@
    ],
    "mech": "Statement",
    "cta": "DM / keyword",
-   "stage": "Conversion"
+   "stage": "Conversion",
+   "_score": 0.9199999999999999,
+   "_er": 0.05398052691867125
   },
   "4025958776549139571": {
    "id": "4025958776549139571",
@@ -756,7 +802,9 @@
    ],
    "mech": "One-liner",
    "cta": "None",
-   "stage": "Reach"
+   "stage": "Reach",
+   "_score": 0.32,
+   "_er": 0.005154639175257732
   },
   "4025958220568933444": {
    "id": "4025958220568933444",
@@ -787,7 +835,9 @@
    ],
    "mech": "Personal confession",
    "cta": "None",
-   "stage": "Reach"
+   "stage": "Reach",
+   "_score": 0.69,
+   "_er": 0.013602520045819015
   },
   "4025910555139312915": {
    "id": "4025910555139312915",
@@ -818,7 +868,9 @@
    ],
    "mech": "Statement",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.32666666666666666,
+   "_er": 0.005011454753722795
   },
   "4024401546146166544": {
    "id": "4024401546146166544",
@@ -849,7 +901,9 @@
    ],
    "mech": "Statement",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.4066666666666667,
+   "_er": 0.006300114547537228
   },
   "4024401238653399328": {
    "id": "4024401238653399328",
@@ -880,7 +934,9 @@
    ],
    "mech": "Statement",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.49333333333333335,
+   "_er": 0.00902061855670103
   },
   "4024400430100630186": {
    "id": "4024400430100630186",
@@ -911,7 +967,9 @@
    ],
    "mech": "Statement",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.6333333333333333,
+   "_er": 0.009450171821305841
   },
   "4024400228362983524": {
    "id": "4024400228362983524",
@@ -942,7 +1000,9 @@
    ],
    "mech": "Statement",
    "cta": "Question / comments",
-   "stage": "Warm-up"
+   "stage": "Warm-up",
+   "_score": 0.4916666666666667,
+   "_er": 0.007731958762886598
   },
   "4031851752781482586": {
    "id": "4031851752781482586",

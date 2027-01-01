@@ -1,5 +1,45 @@
 [
  {
+  "path": "reports/jeff_navarroo/2027-01-01-1333-own-jeff.md",
+  "title": "Own account review",
+  "accounts": [
+   "jeff_navarroo"
+  ],
+  "brand": "jeff",
+  "focus": "own",
+  "scope": "single",
+  "created": "2027-01-01T13:33:23Z",
+  "requestedBy": "scheduled digest"
+ },
+ {
+  "path": "reports/quintanilla_iness/2027-01-01-1332-own-ines.md",
+  "title": "Own account review",
+  "accounts": [
+   "quintanilla_iness"
+  ],
+  "brand": "ines",
+  "focus": "own",
+  "scope": "single",
+  "created": "2027-01-01T13:32:15Z",
+  "requestedBy": "scheduled digest"
+ },
+ {
+  "path": "reports/all-jeff/2027-01-01-1327-full-jeff.md",
+  "title": "Full analysis - all Jeff's competitors",
+  "accounts": [
+   "heyismail.co",
+   "joshuatlindsey",
+   "dr.dan.phd",
+   "stephanspeaks",
+   "narcabusecoach"
+  ],
+  "brand": "jeff",
+  "focus": "full",
+  "scope": "all",
+  "created": "2027-01-01T13:27:38Z",
+  "requestedBy": "scheduled digest"
+ },
+ {
   "path": "reports/jeff_navarroo/2026-12-01-2329-own-jeff.md",
   "title": "Own account review",
   "accounts": [
